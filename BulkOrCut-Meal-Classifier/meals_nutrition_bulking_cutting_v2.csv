@@ -1,0 +1,841 @@
+meal_id,meal_name,serving_g,calories,protein_g,carbs_g,fat_g,fiber_g,sugar_g,sodium_mg,target
+MEAL_0001,PB & Banana Triple-Decker Sandwich + Whole Milk,404,713,26.8,89.5,27.0,8.8,22.0,449,bulking
+MEAL_0002,Tofu & Cashew Stir-Fry + Jasmine Rice,588,776,33.5,94.4,29.1,7.3,9.2,936,bulking
+MEAL_0003,Spaghetti Bolognese (Pasta + Ground Beef 85/15),525,859,49.9,107.5,23.8,5.7,7.4,824,bulking
+MEAL_0004,Steak Fajita Rice Bowl + Beans + Cheese,545,766,61.6,75.2,24.3,9.1,4.9,854,bulking
+MEAL_0005,Beef Kofta Sandwich + Tahini + Baladi Bread,257,437,30.0,32.9,19.7,3.5,1.9,403,bulking
+MEAL_0006,Grilled Chicken Skewers + Tabbouleh Salad,379,387,47.3,26.8,9.4,5.1,2.8,553,cutting
+MEAL_0007,Oatmeal + Skim Milk + Whey + Mixed Berries,354,368,30.8,48.3,5.7,5.1,10.2,179,cutting
+MEAL_0008,Grilled Salmon + Steamed Kale & Zucchini,297,324,33.6,9.0,17.0,4.6,2.9,398,cutting
+MEAL_0009,High-Protein Chicken & Red Lentil Stew,442,446,50.5,47.2,6.2,10.7,4.0,562,cutting
+MEAL_0010,Grilled Chicken Breast + Steamed Broccoli,455,402,68.1,14.7,9.4,5.2,3.1,426,cutting
+MEAL_0011,Lean Beef Stir-Fry + Brown Rice + Broccoli,421,443,48.1,43.3,10.5,4.4,3.7,606,cutting
+MEAL_0012,Turkey Meatballs + Zucchini & Whole Wheat Pasta,557,499,43.2,45.9,16.3,9.5,6.9,718,cutting
+MEAL_0013,Crispy Chicken Tortilla Wrap + Cheddar + Garlic Mayo,316,513,31.3,46.1,22.4,2.5,3.7,750,bulking
+MEAL_0014,Whole Wheat Chicken Wrap + Greek Yogurt Sauce,477,606,58.5,43.7,21.0,5.6,4.1,894,cutting
+MEAL_0015,Grilled Chicken Breast + Boiled Potatoes,381,347,46.3,31.2,4.4,4.5,1.9,414,cutting
+MEAL_0016,Cottage Cheese + Banana + Sliced Almonds,413,438,34.6,43.4,15.7,6.2,18.1,586,cutting
+MEAL_0017,Grilled Chicken Skewers + Tabbouleh Salad,461,466,61.1,30.9,10.2,6.3,3.0,507,cutting
+MEAL_0018,Egg White Omelet + Mushrooms & Spinach,239,204,29.2,5.1,6.6,2.2,1.7,331,cutting
+MEAL_0019,Chicken Caesar Salad (Greek Yogurt Dressing),252,239,33.7,9.3,8.0,2.4,2.0,461,cutting
+MEAL_0020,Banana Oat Smoothie (Whole Milk + Banana + Oats + PB),430,470,19.8,60.6,16.6,5.1,21.6,205,bulking
+MEAL_0021,Garlic Shrimp Stir-Fry + Zucchini Noodles,334,275,39.0,14.2,5.5,4.0,4.0,498,cutting
+MEAL_0022,Lean Sirloin Steak + Mixed Arugula Salad,259,286,40.5,10.1,9.1,2.7,3.0,362,cutting
+MEAL_0023,Mass Gainer Oats (Oats + Whole Milk + Banana + PB),494,728,31.4,98.6,23.2,9.1,27.7,373,bulking
+MEAL_0024,Shawarma Rice Platter + Yellow Rice + Garlic Sauce,534,708,53.4,68.3,24.8,3.0,4.0,902,bulking
+MEAL_0025,Sardines in Olive Oil + Sourdough + Avocado,506,772,39.8,82.5,30.4,8.9,3.6,851,bulking
+MEAL_0026,Sardines in Water + Tomato & Onion Salad,288,282,31.8,8.6,13.0,3.3,3.2,558,cutting
+MEAL_0027,Boiled Eggs + Cucumber & Tomato Plate,306,332,26.7,9.3,20.6,2.6,4.5,337,cutting
+MEAL_0028,Hummus + Olive Oil + Pita Bread Platter,216,314,12.2,35.9,14.8,6.3,1.8,425,bulking
+MEAL_0029,Grilled Chicken Burger on Whole Bun (No Mayo),258,291,26.7,28.6,7.7,3.4,3.0,390,cutting
+MEAL_0030,Full-Fat Greek Yogurt + Granola + Honey,363,538,25.7,56.2,24.6,6.5,30.3,210,bulking
+MEAL_0031,Honey Garlic Salmon + Noodles + Sesame Seeds,528,744,46.7,83.9,26.2,4.7,11.3,869,bulking
+MEAL_0032,"Trail Mix Bowl (Almonds, Walnuts, Dark Choc, Raisins)",129,416,11.0,43.3,21.7,7.2,25.1,86,bulking
+MEAL_0033,Garlic Shrimp Stir-Fry + Zucchini Noodles,339,242,39.3,11.1,4.8,3.6,3.6,583,cutting
+MEAL_0034,Grilled Chicken Burger on Whole Bun (No Mayo),487,613,61.2,53.8,16.7,5.6,6.5,841,cutting
+MEAL_0035,Crispy Baked Chicken Drumsticks + Mac & Cheese,498,743,48.0,59.7,34.4,2.5,5.3,950,bulking
+MEAL_0036,Granola Bar + Whey Shake with Whole Milk,414,439,39.0,38.4,14.5,3.7,21.9,267,bulking
+MEAL_0037,Sirloin Steak + Mashed Potatoes + Butter,642,901,66.9,70.7,38.3,5.5,4.8,830,bulking
+MEAL_0038,Grilled Kofta + Tahini + Rice + Pita Bread,437,590,39.5,59.8,20.3,3.6,3.3,724,bulking
+MEAL_0039,Minced Turkey Breast Stir-Fry + Cabbage & Carrots,403,305,41.3,18.6,7.0,6.0,6.0,491,cutting
+MEAL_0040,Peanut Butter & Honey Whole Wheat Toast,262,533,21.8,63.8,21.4,6.6,16.2,418,bulking
+MEAL_0041,Creamy Garlic Shrimp Risotto + Parmesan,337,519,31.3,61.3,17.7,1.8,2.2,543,bulking
+MEAL_0042,Large Beef & Bean Burrito with Cheese & Guac,650,985,54.3,116.6,34.9,12.9,5.9,1300,bulking
+MEAL_0043,Protein Oat Pancakes + Maple Syrup + Almond Butter,441,643,38.6,78.8,19.7,7.4,25.2,504,bulking
+MEAL_0044,Chicken Alfredo Pasta with Cream & Parmesan,388,701,55.2,67.0,23.0,3.3,3.7,657,bulking
+MEAL_0045,Banana Oat Smoothie (Whole Milk + Banana + Oats + PB),463,503,18.5,64.7,18.0,9.2,28.6,211,bulking
+MEAL_0046,Tuna & Chickpea Mediterranean Bowl,299,351,33.7,30.3,10.2,6.3,3.2,323,cutting
+MEAL_0047,Scrambled Eggs + Cheddar + Toast + Hashbrowns,486,770,37.6,61.3,40.2,3.7,5.6,910,bulking
+MEAL_0048,Cottage Cheese & Almond Butter Pancakes + Banana,283,425,22.9,41.7,16.8,4.2,12.8,262,cutting
+MEAL_0049,Volume Chicken Burrito Bowl (Cauliflower Rice + Beans),424,366,37.6,35.0,8.1,8.5,3.7,521,cutting
+MEAL_0050,Sourdough Avocado Toast + Fried Eggs + Olive Oil,372,592,22.9,53.8,30.6,9.5,3.6,614,bulking
+MEAL_0051,Turkey & Veggie Stuffed Bell Peppers,307,257,28.4,21.0,6.4,4.0,6.0,452,cutting
+MEAL_0052,Baked Haddock + Mashed Cauliflower + Peas,432,344,52.1,24.7,4.7,7.1,5.5,561,cutting
+MEAL_0053,Granola Bar + Whey Shake with Whole Milk,321,373,30.9,39.6,10.2,3.1,15.8,218,cutting
+MEAL_0054,Teriyaki Chicken Thighs + Jasmine Rice,479,723,41.5,90.7,21.2,2.6,12.3,919,bulking
+MEAL_0055,Granola Bar + Whey Shake with Whole Milk,449,535,40.8,59.7,14.6,4.2,28.4,299,bulking
+MEAL_0056,Minced Turkey Breast Stir-Fry + Cabbage & Carrots,293,244,35.1,14.2,5.8,4.6,4.1,375,cutting
+MEAL_0057,Salmon & Cream Cheese Bagel + Scrambled Eggs,574,933,60.9,108.5,27.8,4.2,10.3,1179,bulking
+MEAL_0058,Pesto Chicken Pasta with Pine Nuts & Olive Oil,366,610,36.5,63.2,21.9,3.8,2.6,544,bulking
+MEAL_0059,Low-Fat Cottage Cheese + Bell Peppers & Tomato,296,199,23.6,13.1,4.2,3.1,6.2,486,cutting
+MEAL_0060,Minced Turkey Breast Stir-Fry + Cabbage & Carrots,285,243,34.1,13.4,5.8,5.2,4.0,363,cutting
+MEAL_0061,Turkey & Veggie Stuffed Bell Peppers,356,304,38.5,20.1,7.4,5.6,6.3,507,cutting
+MEAL_0062,Hummus + Olive Oil + Pita Bread Platter,247,419,11.3,45.7,20.4,7.3,2.1,502,bulking
+MEAL_0063,Peanut Chicken Udon Noodles + Peanut Sauce,552,935,63.3,107.1,27.7,6.5,10.9,950,bulking
+MEAL_0064,Volume Chicken Burrito Bowl (Cauliflower Rice + Beans),426,385,45.4,38.8,7.1,7.9,3.7,543,cutting
+MEAL_0065,Salmon Fillet + Quinoa + Steamed Asparagus,349,414,34.9,34.4,15.9,4.6,2.3,327,cutting
+MEAL_0066,Steamed Edamame & Grilled Tofu Bowl + Bok Choy,393,288,25.6,19.9,12.2,7.4,3.2,489,cutting
+MEAL_0067,Shawarma Rice Platter + Yellow Rice + Garlic Sauce,441,703,41.6,83.4,23.0,2.4,2.9,705,bulking
+MEAL_0068,Beef Meatballs + Mashed Sweet Potatoes + Olive Oil,623,908,57.6,88.6,36.5,7.6,13.5,923,bulking
+MEAL_0069,Crispy Chicken Tortilla Wrap + Cheddar + Garlic Mayo,374,617,43.1,55.1,25.8,3.0,3.7,782,bulking
+MEAL_0070,Fried Egg & Cheddar Bagel Sandwich,288,609,29.7,64.4,23.9,2.3,7.0,906,bulking
+MEAL_0071,Turkey & Veggie Stuffed Bell Peppers,280,234,28.4,16.3,5.3,4.3,5.2,341,cutting
+MEAL_0072,Tuna Melt Panini with Mozzarella & Mayo,380,669,47.4,55.1,27.7,3.3,4.1,1043,bulking
+MEAL_0073,Beef Meatballs + Mashed Sweet Potatoes + Olive Oil,551,828,51.7,88.5,29.1,7.5,11.0,735,bulking
+MEAL_0074,Granola Bar + Whey Shake with Whole Milk,433,497,31.9,57.1,15.2,3.7,22.9,299,bulking
+MEAL_0075,Roasted Chicken Thighs + White Rice,405,606,42.8,59.0,22.2,1.4,0.6,490,bulking
+MEAL_0076,Egg White Omelet + Mushrooms & Spinach,286,253,38.5,8.2,8.1,2.7,1.7,356,cutting
+MEAL_0077,Turkey Meatballs + Zucchini & Whole Wheat Pasta,514,518,55.7,41.9,14.4,6.1,6.5,646,cutting
+MEAL_0078,Chicken Breast + White Rice + Olive Oil,550,778,65.6,90.2,16.6,2.3,0.9,505,bulking
+MEAL_0079,Coconut Chicken Curry + Basmati Rice,473,738,43.0,82.0,26.2,4.0,5.5,682,bulking
+MEAL_0080,Sourdough Avocado Toast + Fried Eggs + Olive Oil,228,422,15.7,36.0,22.3,5.3,2.5,297,bulking
+MEAL_0081,0% Greek Yogurt Bowl + Strawberries + Chia,329,198,25.0,20.7,2.6,4.9,12.1,102,cutting
+MEAL_0082,Boiled Eggs + Cucumber & Tomato Plate,203,180,13.0,4.9,11.0,1.5,3.4,212,cutting
+MEAL_0083,Poached Chicken Breast + Green Salad + Lemon,334,311,55.9,9.2,6.1,3.4,2.9,413,cutting
+MEAL_0084,Pesto Chicken Pasta with Pine Nuts & Olive Oil,554,945,58.9,89.5,37.2,5.4,3.9,796,bulking
+MEAL_0085,Double Beef Burger + Brioche Bun + Potato Wedges,343,545,39.6,48.8,20.7,3.2,5.4,711,bulking
+MEAL_0086,Turkey & Veggie Stuffed Bell Peppers,379,290,39.4,22.0,6.0,5.2,6.0,468,cutting
+MEAL_0087,Steak Fajita Rice Bowl + Beans + Cheese,578,799,54.9,90.9,23.9,9.6,4.7,972,bulking
+MEAL_0088,Tuna & White Bean Mediterranean Salad,386,350,47.2,26.0,6.9,9.4,2.0,627,cutting
+MEAL_0089,Tofu & Cashew Stir-Fry + Jasmine Rice,576,703,37.2,76.1,28.0,6.8,9.2,879,bulking
+MEAL_0090,Grilled Salmon + Steamed Kale & Zucchini,360,356,35.7,15.3,18.4,4.3,3.5,460,cutting
+MEAL_0091,Baked Cod Fillet + Roasted Asparagus + Lemon,224,188,33.9,6.9,3.2,3.1,1.5,220,cutting
+MEAL_0092,Salmon & Cream Cheese Bagel + Scrambled Eggs,334,540,34.8,55.0,19.7,2.2,5.7,755,bulking
+MEAL_0093,Baked Ziti with Ground Turkey & Mozzarella,342,532,41.1,55.9,14.9,3.3,4.4,623,bulking
+MEAL_0094,Grilled Kofta + Tahini + Rice + Pita Bread,544,778,47.6,84.4,26.4,6.2,3.6,847,bulking
+MEAL_0095,Oats Cooked in Water + Whey + Cinnamon,416,387,37.4,44.9,6.5,5.8,3.0,243,cutting
+MEAL_0096,Low-Fat Cottage Cheese + Bell Peppers & Tomato,294,195,24.0,11.7,4.2,2.6,6.0,469,cutting
+MEAL_0097,Sirloin Steak + Mashed Potatoes + Butter,644,1040,77.6,103.0,36.8,5.1,3.9,909,bulking
+MEAL_0098,Grilled Sea Bass + Steamed Spinach + Tomatoes,228,204,31.7,6.5,5.7,2.4,2.2,315,cutting
+MEAL_0099,Coconut Chicken Curry + Basmati Rice,622,900,50.6,104.5,30.8,5.2,5.5,1109,bulking
+MEAL_0100,Shakshuka (3 Eggs + Tomato Sauce) + Pita Bread,329,321,20.5,35.1,11.9,3.9,6.5,456,cutting
+MEAL_0101,Grilled Lamb Chops + Couscous + Olive Oil,519,748,56.2,64.9,28.1,5.0,2.5,648,bulking
+MEAL_0102,Roast Chicken Leg Quarters + Sweet Potato Mash + Butter,344,529,34.0,41.1,26.1,3.8,5.4,444,bulking
+MEAL_0103,Oatmeal + Skim Milk + Whey + Mixed Berries,357,381,33.8,45.2,5.5,6.8,11.2,233,cutting
+MEAL_0104,Grilled Chicken Breast + Steamed Broccoli,231,218,37.6,6.7,3.9,3.6,1.5,258,cutting
+MEAL_0105,Steamed Edamame & Grilled Tofu Bowl + Bok Choy,312,248,23.6,18.0,10.2,7.0,2.8,433,cutting
+MEAL_0106,Poached Chicken Breast + Green Salad + Lemon,284,234,38.4,8.4,4.9,3.2,2.1,315,cutting
+MEAL_0107,Peanut Butter & Honey Whole Wheat Toast,299,656,23.5,74.6,30.1,8.1,20.7,623,bulking
+MEAL_0108,Low-Fat Quark + Blueberries + Flaxseeds,299,160,24.4,13.5,1.7,3.9,9.4,102,cutting
+MEAL_0109,Creamy Garlic Shrimp Risotto + Parmesan,425,582,38.4,63.5,18.5,2.3,3.0,743,bulking
+MEAL_0110,Lentil Soup + Grilled Chicken Strips,283,240,30.4,20.3,4.0,5.4,1.9,490,cutting
+MEAL_0111,Double Beef Burger + Brioche Bun + Potato Wedges,549,915,64.4,85.0,36.4,5.2,9.3,1040,bulking
+MEAL_0112,Beef Meatballs + Mashed Sweet Potatoes + Olive Oil,515,715,52.8,63.8,27.6,6.1,8.7,767,bulking
+MEAL_0113,Grilled Prawns + Roasted Bell Peppers & Onion,313,258,39.7,12.7,4.7,3.4,5.0,451,cutting
+MEAL_0114,Poached Chicken Breast + Green Salad + Lemon,424,370,63.0,10.2,7.7,5.1,3.4,531,cutting
+MEAL_0115,Grilled Chicken Breast + Boiled Potatoes,383,393,54.4,30.7,4.9,4.5,2.2,444,cutting
+MEAL_0116,Roast Chicken Leg Quarters + Sweet Potato Mash + Butter,394,613,39.7,64.3,22.1,4.3,5.6,512,bulking
+MEAL_0117,Lentil Soup + Grilled Chicken Strips,386,334,38.7,34.2,5.5,7.9,2.6,519,cutting
+MEAL_0118,PB & Banana Triple-Decker Sandwich + Whole Milk,435,648,32.7,72.1,25.7,8.7,23.5,450,bulking
+MEAL_0119,Full-Fat Cottage Cheese + Honey + Walnuts,259,386,25.0,20.6,22.0,2.4,18.5,481,bulking
+MEAL_0120,Cottage Cheese + Banana + Sliced Almonds,384,380,29.2,34.0,14.4,7.0,18.0,489,cutting
+MEAL_0121,Overnight Oats Bulk Jar (Oats + Whole Milk + Whey + Walnuts),408,549,34.8,59.5,18.6,6.9,17.0,263,bulking
+MEAL_0122,Grilled Tilapia + Cauliflower Rice + Green Beans,425,391,58.7,18.2,7.7,8.5,4.5,505,cutting
+MEAL_0123,Baked Ziti with Ground Turkey & Mozzarella,503,823,46.0,95.4,29.0,4.7,6.6,760,bulking
+MEAL_0124,Grilled Halloumi & Chicken Rice Bowl + Tahini,614,867,64.9,88.2,28.7,4.9,5.2,1182,bulking
+MEAL_0125,Low-Fat Cottage Cheese + Bell Peppers & Tomato,321,177,26.4,13.1,3.6,2.7,6.1,494,cutting
+MEAL_0126,Scrambled Eggs + Cheddar + Toast + Hashbrowns,327,492,26.7,47.1,20.3,2.3,4.4,580,bulking
+MEAL_0127,Chicken Shawarma Salad Bowl (Light Tahini),266,262,33.6,11.9,7.3,3.8,3.2,317,cutting
+MEAL_0128,Full-Fat Cottage Cheese + Honey + Walnuts,181,306,17.8,19.7,16.6,1.4,15.6,342,bulking
+MEAL_0129,Chicken Biryani Bowl with Spiced Rice & Cashews,673,1015,71.3,118.5,28.2,4.4,6.9,1077,bulking
+MEAL_0130,Lean Beef Stir-Fry + Brown Rice + Broccoli,294,325,24.6,32.2,9.1,3.4,2.4,357,cutting
+MEAL_0131,Chicken Shawarma Salad Bowl (Light Tahini),479,457,53.5,28.9,14.0,6.7,6.3,808,cutting
+MEAL_0132,Lean Sirloin Steak + Mixed Arugula Salad,366,350,58.8,10.0,10.0,4.2,4.0,391,cutting
+MEAL_0133,Protein Oat Pancakes + Maple Syrup + Almond Butter,412,628,35.5,62.9,24.9,7.0,23.0,469,bulking
+MEAL_0134,Chicken & Vegetable Clear Broth Soup + Boiled Egg,464,287,36.9,18.8,7.7,4.8,3.8,661,cutting
+MEAL_0135,Grilled Halloumi & Chicken Rice Bowl + Tahini,590,871,55.1,92.3,31.2,4.7,4.2,1202,bulking
+MEAL_0136,Sardines in Water + Tomato & Onion Salad,228,223,24.2,4.9,11.6,2.6,2.8,415,cutting
+MEAL_0137,Rice Cakes + Boiled Eggs + Avocado,247,299,19.8,20.7,17.3,3.8,1.1,430,cutting
+MEAL_0138,Chicken & Vegetable Clear Broth Soup + Boiled Egg,553,356,48.2,20.3,9.1,6.0,4.8,851,cutting
+MEAL_0139,Oatmeal + Skim Milk + Whey + Mixed Berries,376,334,31.2,39.5,6.6,6.5,12.6,224,cutting
+MEAL_0140,Baked Lean Chicken Kofta + Grilled Eggplant,225,215,28.5,11.4,6.2,3.7,2.5,310,cutting
+MEAL_0141,Chicken Biryani Bowl with Spiced Rice & Cashews,630,834,54.2,94.7,26.0,4.9,7.1,980,bulking
+MEAL_0142,Boiled Eggs + Cucumber & Tomato Plate,305,292,24.6,9.3,15.4,2.6,4.5,335,cutting
+MEAL_0143,Overnight Oats Bulk Jar (Oats + Whole Milk + Whey + Walnuts),478,703,42.0,76.1,25.3,9.8,18.6,309,bulking
+MEAL_0144,Turkey & Veggie Stuffed Bell Peppers,390,342,42.2,25.8,8.2,5.0,7.0,593,cutting
+MEAL_0145,Scrambled Egg Whites + Smoked Salmon,303,236,42.1,3.1,6.4,0.5,0.6,560,cutting
+MEAL_0146,Overnight Oats Bulk Jar (Oats + Whole Milk + Whey + Walnuts),587,777,47.0,85.3,26.6,10.5,18.7,343,bulking
+MEAL_0147,Chicken Shawarma Salad Bowl (Light Tahini),403,383,50.7,22.7,8.5,4.9,4.1,637,cutting
+MEAL_0148,Peanut Butter & Honey Whole Wheat Toast,222,508,20.2,58.0,21.2,5.9,16.4,417,bulking
+MEAL_0149,Double Beef Burger + Brioche Bun + Potato Wedges,591,1014,66.8,85.8,44.0,4.9,11.2,1010,bulking
+MEAL_0150,Shakshuka (3 Eggs + Tomato Sauce) + Pita Bread,290,311,18.4,29.8,14.0,3.1,5.9,377,cutting
+MEAL_0151,Chicken Biryani Bowl with Spiced Rice & Cashews,697,1001,71.8,119.1,26.0,6.0,6.8,1146,bulking
+MEAL_0152,Egg White Omelet + Mushrooms & Spinach,326,283,40.2,7.4,9.7,2.5,2.2,366,cutting
+MEAL_0153,Tofu & Cashew Stir-Fry + Jasmine Rice,554,774,34.6,95.2,28.4,7.6,9.9,760,bulking
+MEAL_0154,Tuna & Chickpea Mediterranean Bowl,413,456,46.2,38.9,12.8,9.2,4.0,537,cutting
+MEAL_0155,Bulk Whey Smoothie (Whole Milk + Oats + PB + Honey),527,714,36.8,87.3,23.7,7.3,22.9,374,bulking
+MEAL_0156,Chicken Alfredo Pasta with Cream & Parmesan,590,1075,77.8,100.1,39.1,4.0,5.8,1078,bulking
+MEAL_0157,Peanut Butter & Honey Whole Wheat Toast,232,411,17.7,39.5,21.8,5.6,22.5,480,bulking
+MEAL_0158,Crispy Chicken Tortilla Wrap + Cheddar + Garlic Mayo,401,658,48.6,53.8,27.1,3.7,4.9,1022,bulking
+MEAL_0159,Grilled Lamb Chops + Couscous + Olive Oil,592,954,59.5,89.5,39.4,4.8,2.6,728,bulking
+MEAL_0160,Roast Chicken Leg Quarters + Sweet Potato Mash + Butter,614,1005,55.5,89.7,47.5,6.9,11.3,804,bulking
+MEAL_0161,Beef Stroganoff + Egg Noodles,334,535,31.5,60.8,18.1,2.4,3.3,513,bulking
+MEAL_0162,Volume Chicken Burrito Bowl (Cauliflower Rice + Beans),561,500,56.3,47.5,10.2,10.4,4.9,764,cutting
+MEAL_0163,Full-Fat Greek Yogurt + Granola + Honey,279,444,20.4,44.6,20.4,4.8,21.5,147,bulking
+MEAL_0164,Peanut Butter & Honey Whole Wheat Toast,173,364,13.0,44.1,13.8,4.5,15.6,329,bulking
+MEAL_0165,Sirloin Steak + Mashed Potatoes + Butter,643,928,61.0,94.2,33.6,4.9,5.0,699,bulking
+MEAL_0166,Chicken Alfredo Pasta with Cream & Parmesan,502,929,70.2,87.6,32.4,3.3,5.6,1009,bulking
+MEAL_0167,Honey Garlic Salmon + Noodles + Sesame Seeds,401,637,42.5,63.3,23.5,3.6,10.8,532,bulking
+MEAL_0168,Grilled Lamb Chops + Couscous + Olive Oil,366,520,33.7,45.2,23.3,2.6,1.5,597,bulking
+MEAL_0169,Brioche French Toast + Eggs + Whey & Maple,402,683,38.6,81.3,20.9,3.4,21.0,483,bulking
+MEAL_0170,Salmon & Cream Cheese Bagel + Scrambled Eggs,490,789,53.1,88.3,26.3,3.8,8.6,838,bulking
+MEAL_0171,Hummus + Olive Oil + Pita Bread Platter,247,473,14.0,58.6,20.8,6.7,2.2,442,bulking
+MEAL_0172,Grilled Chicken Breast + Boiled Potatoes,278,288,35.4,23.9,4.1,3.3,1.2,341,cutting
+MEAL_0173,Tuna & White Bean Mediterranean Salad,264,258,31.9,21.0,3.6,4.6,1.7,506,cutting
+MEAL_0174,2% Greek Yogurt + Granola + Apple Slices,463,440,28.3,49.5,14.4,6.1,25.4,192,cutting
+MEAL_0175,Baked Cod Fillet + Roasted Asparagus + Lemon,363,298,47.2,12.1,5.5,5.0,3.1,408,cutting
+MEAL_0176,Crispy Baked Chicken Drumsticks + Mac & Cheese,599,866,61.9,78.9,34.0,3.2,5.2,1224,bulking
+MEAL_0177,Chicken Caesar Salad (Greek Yogurt Dressing),258,258,36.1,8.3,8.8,3.2,2.4,482,cutting
+MEAL_0178,Baked Haddock + Mashed Cauliflower + Peas,284,225,36.7,13.5,2.8,4.5,4.0,337,cutting
+MEAL_0179,High-Protein Chicken & Red Lentil Stew,541,555,55.6,58.4,9.5,12.3,4.0,745,cutting
+MEAL_0180,Baked Lean Chicken Kofta + Grilled Eggplant,285,255,42.2,10.1,5.9,5.4,3.5,375,cutting
+MEAL_0181,Beef Stroganoff + Egg Noodles,631,946,61.6,90.0,39.1,3.5,6.9,1086,bulking
+MEAL_0182,Minced Turkey Breast Stir-Fry + Cabbage & Carrots,462,393,54.2,22.9,8.9,6.3,7.0,567,cutting
+MEAL_0183,Boiled Eggs + Cucumber & Tomato Plate,265,245,20.7,7.9,15.0,2.4,3.5,258,cutting
+MEAL_0184,Sardines in Olive Oil + Sourdough + Avocado,313,477,28.2,48.5,20.3,6.2,1.8,490,bulking
+MEAL_0185,Oatmeal + Skim Milk + Whey + Mixed Berries,308,316,30.7,36.2,5.0,5.5,8.5,211,cutting
+MEAL_0186,Granola Bar + Whey Shake with Whole Milk,507,565,37.8,60.6,19.0,5.5,26.5,361,bulking
+MEAL_0187,Loaded Baked Potato + Ground Beef + Cheddar + Sour Cream,433,528,38.0,50.8,20.5,4.6,4.5,643,bulking
+MEAL_0188,Crispy Chicken Tortilla Wrap + Cheddar + Garlic Mayo,287,478,32.6,39.1,20.8,2.6,3.5,761,bulking
+MEAL_0189,Chicken Breast + White Rice + Olive Oil,500,707,54.6,82.9,17.2,2.4,1.1,478,bulking
+MEAL_0190,Protein Oat Pancakes + Maple Syrup + Almond Butter,402,598,34.5,76.4,17.7,6.8,28.4,479,bulking
+MEAL_0191,Tuna Salad + Cucumber + Lemon Olive Oil Dressing,306,296,44.4,9.5,8.3,3.0,3.7,585,cutting
+MEAL_0192,Whey Isolate Shake in Water + Green Apple,502,282,35.6,33.6,1.9,6.0,22.0,238,cutting
+MEAL_0193,Brioche French Toast + Eggs + Whey & Maple,327,471,28.2,57.5,16.3,2.7,17.7,377,bulking
+MEAL_0194,Low-Fat Cottage Cheese + Bell Peppers & Tomato,251,151,20.7,9.5,3.4,2.0,4.7,426,cutting
+MEAL_0195,Grilled Salmon + Basmati Rice + Avocado,336,542,36.3,52.7,20.8,4.9,1.5,319,bulking
+MEAL_0196,Roasted Chicken Thighs + White Rice,262,343,27.8,31.7,11.3,0.9,0.3,390,bulking
+MEAL_0197,Tuna & White Bean Mediterranean Salad,288,270,37.2,20.7,4.4,6.4,1.5,459,cutting
+MEAL_0198,Cottage Cheese & Almond Butter Pancakes + Banana,376,506,29.9,54.9,18.4,6.8,15.3,503,bulking
+MEAL_0199,Crispy Baked Chicken Drumsticks + Mac & Cheese,611,912,59.9,82.4,37.8,3.2,6.7,1280,bulking
+MEAL_0200,Bulk Whey Smoothie (Whole Milk + Oats + PB + Honey),697,954,52.6,117.5,32.6,8.9,39.4,451,bulking
+MEAL_0201,Creamy Garlic Shrimp Risotto + Parmesan,409,603,38.5,65.0,19.8,2.1,3.0,702,bulking
+MEAL_0202,Baked Cod Fillet + Roasted Asparagus + Lemon,304,247,41.1,8.9,4.9,4.3,2.5,343,cutting
+MEAL_0203,Tuna Salad + Cucumber + Lemon Olive Oil Dressing,228,213,31.1,6.9,6.0,2.2,2.6,382,cutting
+MEAL_0204,Cheddar Cheese Omelet + Buttered White Toast,419,725,40.2,43.7,43.7,2.3,5.4,956,bulking
+MEAL_0205,Low-Fat Kefir + Whey Isolate + Raspberries,430,300,36.7,31.1,4.1,5.3,13.5,253,cutting
+MEAL_0206,Grilled Prawns + Roasted Bell Peppers & Onion,331,258,39.8,15.2,3.8,4.1,6.4,564,cutting
+MEAL_0207,Peanut Chicken Udon Noodles + Peanut Sauce,616,902,54.5,106.8,29.4,7.1,14.3,1074,bulking
+MEAL_0208,Grilled Sea Bass + Steamed Spinach + Tomatoes,437,396,62.8,11.2,10.0,5.9,4.8,490,cutting
+MEAL_0209,Brioche French Toast + Eggs + Whey & Maple,331,533,30.8,65.4,17.8,2.9,17.8,470,bulking
+MEAL_0210,Creamy Garlic Shrimp Risotto + Parmesan,605,924,56.9,104.8,31.6,2.2,3.6,1143,bulking
+MEAL_0211,Beef Lasagna + Side Garlic Bread,554,897,52.0,95.0,34.0,4.8,10.3,1157,bulking
+MEAL_0212,Tuna Melt Panini with Mozzarella & Mayo,277,487,32.2,39.5,21.8,2.4,3.7,635,bulking
+MEAL_0213,Tuna & White Bean Mediterranean Salad,305,267,33.9,20.2,5.4,5.5,1.6,568,cutting
+MEAL_0214,Double Tuna & Avocado Rice Bowl + Sesame Oil,447,699,47.7,69.3,25.0,4.8,2.6,628,bulking
+MEAL_0215,Tuna & White Bean Mediterranean Salad,240,225,33.4,15.6,3.8,5.4,1.3,437,cutting
+MEAL_0216,Grilled Chicken Breast + Boiled Potatoes,374,373,55.0,26.2,6.0,4.2,2.0,379,cutting
+MEAL_0217,Grilled Chicken Skewers + Tabbouleh Salad,246,260,32.7,16.2,6.6,3.1,2.1,346,cutting
+MEAL_0218,Oats Cooked in Water + Whey + Cinnamon,396,368,34.9,45.7,5.2,6.3,2.4,271,cutting
+MEAL_0219,Peanut Butter & Honey Whole Wheat Toast,182,401,13.4,41.8,20.6,5.3,16.3,292,bulking
+MEAL_0220,Grilled Sirloin + Baked Sweet Potato + Salad,549,555,55.9,51.9,13.9,8.6,11.5,684,cutting
+MEAL_0221,Grilled Salmon + Steamed Kale & Zucchini,357,383,39.7,13.1,19.9,4.4,2.8,451,cutting
+MEAL_0222,"Trail Mix Bowl (Almonds, Walnuts, Dark Choc, Raisins)",134,487,12.7,46.6,26.7,8.0,22.0,77,bulking
+MEAL_0223,Loaded Baked Potato + Ground Beef + Cheddar + Sour Cream,553,890,51.8,85.2,37.7,5.5,5.0,885,bulking
+MEAL_0224,Grilled Prawns + Roasted Bell Peppers & Onion,272,215,35.3,10.5,3.8,2.9,5.0,432,cutting
+MEAL_0225,Cottage Cheese + Banana + Sliced Almonds,333,326,25.6,28.4,12.3,5.0,12.8,389,cutting
+MEAL_0226,Shawarma Rice Platter + Yellow Rice + Garlic Sauce,533,741,56.5,75.5,24.5,2.7,4.0,965,bulking
+MEAL_0227,Banana Oat Smoothie (Whole Milk + Banana + Oats + PB),488,522,19.2,69.0,17.3,7.5,24.8,226,bulking
+MEAL_0228,Beef & Mushroom Risotto + Parmesan + Butter,491,655,37.6,68.7,26.5,3.3,3.3,788,bulking
+MEAL_0229,Whole Wheat Chicken Wrap + Greek Yogurt Sauce,475,666,68.2,54.1,17.5,6.5,4.5,890,cutting
+MEAL_0230,Shakshuka (3 Eggs + Tomato Sauce) + Pita Bread,523,618,32.3,66.9,25.1,5.9,10.5,891,cutting
+MEAL_0231,Chicken Biryani Bowl with Spiced Rice & Cashews,698,924,59.8,104.6,30.8,5.5,6.4,1189,bulking
+MEAL_0232,Coconut Chicken Curry + Basmati Rice,525,719,47.6,75.4,25.3,4.7,5.6,806,bulking
+MEAL_0233,Grilled Halloumi & Chicken Rice Bowl + Tahini,379,611,45.9,57.3,22.9,3.4,2.6,827,bulking
+MEAL_0234,Protein Oat Pancakes + Maple Syrup + Almond Butter,349,561,30.4,71.4,18.0,6.1,20.4,411,bulking
+MEAL_0235,Sliced Turkey Breast Lettuce Wraps + Mustard,265,264,43.3,10.2,4.7,3.0,2.1,583,cutting
+MEAL_0236,Roasted Chicken Thighs + White Rice,469,606,48.7,52.8,22.0,1.5,0.8,719,bulking
+MEAL_0237,Whey Isolate Shake in Water + Green Apple,453,240,32.1,25.7,2.2,5.0,19.1,215,cutting
+MEAL_0238,Volume Chicken Burrito Bowl (Cauliflower Rice + Beans),580,536,53.6,52.3,11.7,8.7,5.1,705,cutting
+MEAL_0239,Baked Haddock + Mashed Cauliflower + Peas,309,279,41.2,17.0,3.8,5.5,4.0,371,cutting
+MEAL_0240,"Trail Mix Bowl (Almonds, Walnuts, Dark Choc, Raisins)",173,714,16.5,64.8,42.5,9.9,36.3,107,bulking
+MEAL_0241,Steamed Edamame & Grilled Tofu Bowl + Bok Choy,229,221,21.3,14.5,7.8,4.2,1.8,294,cutting
+MEAL_0242,Tuna & Chickpea Mediterranean Bowl,477,487,44.1,49.8,11.7,9.7,4.5,661,cutting
+MEAL_0243,Grilled Chicken Breast + Basmati Rice + Veggies,538,549,66.7,50.4,9.3,4.9,2.5,480,cutting
+MEAL_0244,Chicken Fajita Lettuce Cups + Peppers & Salsa,347,323,47.2,16.4,6.4,5.5,5.1,718,cutting
+MEAL_0245,Grilled Chicken Breast + Steamed Broccoli,275,265,47.1,8.3,5.4,3.6,1.9,350,cutting
+MEAL_0246,Grilled Lamb Chops + Couscous + Olive Oil,405,668,36.5,61.1,29.6,3.5,1.2,538,bulking
+MEAL_0247,Sardines in Olive Oil + Sourdough + Avocado,373,625,31.9,52.0,34.2,8.0,2.4,617,bulking
+MEAL_0248,Coconut Chicken Curry + Basmati Rice,388,577,39.4,63.1,18.3,3.9,4.5,548,bulking
+MEAL_0249,Whole Wheat Chicken Wrap + Greek Yogurt Sauce,315,388,41.5,29.7,10.7,4.2,2.6,627,cutting
+MEAL_0250,Tuna Melt Panini with Mozzarella & Mayo,225,396,25.9,31.8,18.8,2.0,2.9,493,bulking
+MEAL_0251,Chicken Fajita Lettuce Cups + Peppers & Salsa,244,211,32.1,11.1,6.1,3.4,4.0,474,cutting
+MEAL_0252,High-Protein Chicken & Red Lentil Stew,510,496,49.6,51.4,8.9,10.0,4.1,672,cutting
+MEAL_0253,Grilled Chicken Breast + Boiled Potatoes,487,495,66.4,42.2,5.6,6.7,2.3,472,cutting
+MEAL_0254,Crispy Baked Chicken Drumsticks + Mac & Cheese,586,906,60.3,91.1,34.0,2.9,7.3,1109,bulking
+MEAL_0255,Grilled Chicken Breast + Steamed Broccoli,375,366,62.4,11.5,8.6,4.8,2.7,510,cutting
+MEAL_0256,Protein Oat Pancakes + Maple Syrup + Almond Butter,446,657,40.9,77.4,19.6,7.7,32.2,473,bulking
+MEAL_0257,Tuna Melt Panini with Mozzarella & Mayo,308,452,34.7,35.6,18.9,2.5,4.0,704,bulking
+MEAL_0258,Low-Fat Quark + Blueberries + Flaxseeds,433,276,42.7,17.8,4.2,5.3,15.9,155,cutting
+MEAL_0259,Pesto Chicken Pasta with Pine Nuts & Olive Oil,401,715,46.6,71.5,26.6,4.6,2.8,592,bulking
+MEAL_0260,"Trail Mix Bowl (Almonds, Walnuts, Dark Choc, Raisins)",94,402,8.9,32.7,25.7,4.3,19.0,72,bulking
+MEAL_0261,Lentil Soup + Grilled Chicken Strips,324,317,39.3,24.6,5.0,6.8,2.0,482,cutting
+MEAL_0262,Low-Fat Cottage Cheese + Bell Peppers & Tomato,299,175,24.8,9.7,4.5,2.3,5.3,490,cutting
+MEAL_0263,Fried Egg & Cheddar Bagel Sandwich,260,467,24.7,45.1,21.2,1.8,6.7,675,bulking
+MEAL_0264,Lentil Soup + Grilled Chicken Strips,488,422,52.3,37.6,7.3,10.7,2.8,645,cutting
+MEAL_0265,Grilled Chicken Burger on Whole Bun (No Mayo),275,319,33.5,23.1,10.8,3.1,3.8,433,cutting
+MEAL_0266,Chicken Breast + White Rice + Olive Oil,551,846,75.3,96.4,18.4,2.5,1.0,598,bulking
+MEAL_0267,Tuna Melt Panini with Mozzarella & Mayo,276,466,33.7,46.9,17.1,1.9,3.2,617,bulking
+MEAL_0268,Rice Cakes + Boiled Eggs + Avocado,255,338,22.9,24.7,16.3,4.9,1.3,389,cutting
+MEAL_0269,Cottage Cheese + Banana + Sliced Almonds,338,369,26.2,37.0,11.9,4.5,18.6,470,cutting
+MEAL_0270,Coconut Chicken Curry + Basmati Rice,659,940,61.5,105.4,30.3,5.9,6.8,792,bulking
+MEAL_0271,Beef Lasagna + Side Garlic Bread,635,1069,63.5,121.0,35.0,5.4,9.5,1190,bulking
+MEAL_0272,Salmon & Cream Cheese Bagel + Scrambled Eggs,461,726,43.7,74.1,27.1,3.4,8.7,929,bulking
+MEAL_0273,Baked Cod Fillet + Roasted Asparagus + Lemon,309,227,38.7,8.9,3.6,4.1,2.4,361,cutting
+MEAL_0274,Honey Garlic Salmon + Noodles + Sesame Seeds,499,739,56.7,72.6,23.0,4.6,13.3,799,bulking
+MEAL_0275,Grilled Kofta + Tahini + Rice + Pita Bread,598,973,55.5,107.5,35.7,6.0,4.6,990,bulking
+MEAL_0276,Large Beef & Bean Burrito with Cheese & Guac,566,856,56.9,80.3,34.2,10.3,4.2,1126,bulking
+MEAL_0277,Double Tuna & Avocado Rice Bowl + Sesame Oil,530,750,54.0,74.7,26.8,6.0,3.3,628,bulking
+MEAL_0278,Whole Wheat Toast + Scrambled Eggs + Avocado,435,482,30.2,38.8,23.6,9.5,4.4,560,cutting
+MEAL_0279,Sourdough Avocado Toast + Fried Eggs + Olive Oil,390,626,28.4,56.8,31.9,8.9,4.3,654,bulking
+MEAL_0280,Crispy Chicken Tortilla Wrap + Cheddar + Garlic Mayo,390,662,38.2,57.4,30.9,3.7,4.0,983,bulking
+MEAL_0281,Grilled Chicken Breast + Basmati Rice + Veggies,429,444,49.7,41.7,8.1,3.9,2.0,477,cutting
+MEAL_0282,Bulk Whey Smoothie (Whole Milk + Oats + PB + Honey),468,673,36.5,83.6,20.2,5.9,27.3,311,bulking
+MEAL_0283,Honey Garlic Salmon + Noodles + Sesame Seeds,419,614,38.8,65.1,21.4,3.6,10.5,760,bulking
+MEAL_0284,Whole Wheat Toast + Scrambled Eggs + Avocado,315,439,22.8,30.7,24.9,6.8,2.9,438,cutting
+MEAL_0285,Grilled Chicken Burger on Whole Bun (No Mayo),413,489,53.6,43.5,11.4,5.6,5.3,653,cutting
+MEAL_0286,Peanut Chicken Udon Noodles + Peanut Sauce,483,736,51.1,80.3,23.3,6.2,9.3,912,bulking
+MEAL_0287,Grilled Kofta + Tahini + Rice + Pita Bread,416,618,36.4,64.4,24.4,3.9,3.3,645,bulking
+MEAL_0288,Chicken Breast + White Rice + Olive Oil,502,715,66.9,74.7,17.1,2.1,0.7,498,bulking
+MEAL_0289,Salmon Fillet + Quinoa + Steamed Asparagus,347,403,33.5,30.1,16.2,5.3,2.7,398,cutting
+MEAL_0290,Oats Cooked in Water + Whey + Cinnamon,404,373,38.2,39.1,6.3,7.3,2.1,258,cutting
+MEAL_0291,Banana Oat Smoothie (Whole Milk + Banana + Oats + PB),304,357,13.3,51.7,10.8,4.3,14.9,161,bulking
+MEAL_0292,Granola Bar + Whey Shake with Whole Milk,332,381,30.5,37.0,12.5,3.3,20.9,181,cutting
+MEAL_0293,"Protein Energy Balls (Oats, Peanut Butter, Dates, Whey)",228,547,25.2,59.5,22.8,7.7,29.4,189,bulking
+MEAL_0294,Steamed Edamame & Grilled Tofu Bowl + Bok Choy,390,304,33.1,23.4,8.7,6.7,3.1,482,cutting
+MEAL_0295,Salmon Fillet + Quinoa + Steamed Asparagus,538,633,55.7,46.5,25.2,6.8,3.6,551,cutting
+MEAL_0296,Steak Fajita Rice Bowl + Beans + Cheese,550,775,61.9,87.2,20.3,8.1,3.6,1000,bulking
+MEAL_0297,Sardines in Water + Tomato & Onion Salad,242,259,29.2,7.1,11.7,2.8,2.4,505,cutting
+MEAL_0298,Chicken Alfredo Pasta with Cream & Parmesan,577,947,71.4,97.3,30.9,4.8,5.7,1121,bulking
+MEAL_0299,Crispy Baked Chicken Drumsticks + Mac & Cheese,413,607,44.2,55.6,21.8,2.2,4.1,686,bulking
+MEAL_0300,0% Greek Yogurt Bowl + Strawberries + Chia,271,151,18.8,13.3,2.2,4.0,9.0,79,cutting
+MEAL_0301,Lentil Soup + Grilled Chicken Strips,336,282,40.9,23.7,5.0,6.8,2.5,498,cutting
+MEAL_0302,Grilled Kofta + Tahini + Rice + Pita Bread,586,887,52.4,98.2,30.6,5.5,3.8,908,bulking
+MEAL_0303,Oats Cooked in Water + Whey + Cinnamon,331,293,31.0,30.4,5.1,3.7,1.9,213,cutting
+MEAL_0304,Grilled Lamb Chops + Couscous + Olive Oil,493,653,45.7,59.4,25.7,3.8,2.3,649,bulking
+MEAL_0305,Lean Sirloin Steak + Mixed Arugula Salad,294,286,32.4,9.0,11.7,3.5,3.5,403,cutting
+MEAL_0306,2% Greek Yogurt + Granola + Apple Slices,278,306,16.2,39.6,8.5,3.6,12.6,127,cutting
+MEAL_0307,Beef Meatballs + Mashed Sweet Potatoes + Olive Oil,425,606,41.2,55.1,24.7,5.3,8.1,539,bulking
+MEAL_0308,Banana Oat Smoothie (Whole Milk + Banana + Oats + PB),390,443,16.7,59.3,16.2,4.6,22.9,168,bulking
+MEAL_0309,Shawarma Rice Platter + Yellow Rice + Garlic Sauce,445,632,44.9,58.7,24.8,2.6,3.2,743,bulking
+MEAL_0310,Scrambled Egg Whites + Smoked Salmon,414,291,50.5,4.0,7.7,0.7,0.6,797,cutting
+MEAL_0311,Beef Kofta Sandwich + Tahini + Baladi Bread,407,692,43.6,55.9,30.5,4.6,3.3,1015,bulking
+MEAL_0312,Baked Cod Fillet + Roasted Asparagus + Lemon,256,194,29.4,6.2,4.6,3.8,2.4,274,cutting
+MEAL_0313,Low-Fat Cottage Cheese + Bell Peppers & Tomato,419,267,33.0,16.7,6.3,3.8,6.0,735,cutting
+MEAL_0314,Sardines in Olive Oil + Sourdough + Avocado,418,679,35.9,54.1,34.0,8.6,2.6,688,bulking
+MEAL_0315,Steak Fajita Rice Bowl + Beans + Cheese,663,992,66.7,115.7,29.9,11.2,5.2,1090,bulking
+MEAL_0316,Egg White Omelet + Mushrooms & Spinach,300,254,33.8,7.3,9.0,3.3,1.9,466,cutting
+MEAL_0317,2% Greek Yogurt + Granola + Apple Slices,503,469,31.7,56.4,13.1,8.3,26.7,219,cutting
+MEAL_0318,Beef Lasagna + Side Garlic Bread,619,826,44.8,94.7,31.3,5.1,9.1,1223,bulking
+MEAL_0319,Low-Fat Quark + Blueberries + Flaxseeds,234,174,22.6,12.4,2.9,3.1,6.4,97,cutting
+MEAL_0320,Beef & Mushroom Risotto + Parmesan + Butter,444,730,42.9,82.5,25.9,2.6,3.7,644,bulking
+MEAL_0321,Cheddar Cheese Omelet + Buttered White Toast,308,468,26.8,30.3,26.7,1.5,3.5,656,bulking
+MEAL_0322,Beef Kofta Sandwich + Tahini + Baladi Bread,347,569,37.4,50.0,23.7,4.0,3.1,668,bulking
+MEAL_0323,Mass Gainer Oats (Oats + Whole Milk + Banana + PB),622,958,45.1,114.4,33.8,11.4,30.9,371,bulking
+MEAL_0324,Grilled Salmon + Basmati Rice + Avocado,332,535,32.3,50.0,23.8,4.0,1.5,327,bulking
+MEAL_0325,Steak Fajita Rice Bowl + Beans + Cheese,566,831,59.7,88.6,25.7,7.4,5.6,982,bulking
+MEAL_0326,Spaghetti Bolognese (Pasta + Ground Beef 85/15),332,501,30.0,57.6,16.4,3.4,5.6,427,bulking
+MEAL_0327,PB & Banana Triple-Decker Sandwich + Whole Milk,360,563,22.0,79.7,17.6,7.8,19.4,448,bulking
+MEAL_0328,Beef & Mushroom Risotto + Parmesan + Butter,583,936,55.3,111.1,29.8,4.2,4.6,1135,bulking
+MEAL_0329,Loaded Baked Potato + Ground Beef + Cheddar + Sour Cream,370,517,35.2,50.1,18.3,3.9,3.8,589,bulking
+MEAL_0330,Fried Egg & Cheddar Bagel Sandwich,244,510,22.3,60.9,20.0,2.0,5.5,728,bulking
+MEAL_0331,Beef Lasagna + Side Garlic Bread,356,519,31.9,46.5,22.5,2.6,5.1,776,bulking
+MEAL_0332,Chicken & Vegetable Clear Broth Soup + Boiled Egg,545,355,44.0,21.3,9.6,5.3,4.6,858,cutting
+MEAL_0333,Lean Beef Stir-Fry + Brown Rice + Broccoli,555,640,57.3,56.8,19.0,6.9,5.0,725,bulking
+MEAL_0334,Garlic Shrimp Stir-Fry + Zucchini Noodles,451,388,61.4,17.4,6.9,4.1,5.1,673,cutting
+MEAL_0335,Loaded Baked Potato + Ground Beef + Cheddar + Sour Cream,544,827,51.7,71.9,37.2,6.6,4.3,935,bulking
+MEAL_0336,Grilled Lamb Chops + Couscous + Olive Oil,483,697,39.5,63.7,31.3,3.8,2.1,577,bulking
+MEAL_0337,Brioche French Toast + Eggs + Whey & Maple,313,498,29.6,59.7,15.9,2.6,15.9,366,bulking
+MEAL_0338,Sourdough Avocado Toast + Fried Eggs + Olive Oil,239,421,16.9,36.0,22.1,5.7,2.6,458,bulking
+MEAL_0339,Grilled Chicken Breast + Basmati Rice + Veggies,317,314,33.1,31.0,5.6,2.7,1.8,321,cutting
+MEAL_0340,Honey Garlic Salmon + Noodles + Sesame Seeds,364,551,35.8,57.7,18.7,2.5,9.7,706,bulking
+MEAL_0341,Chicken Shawarma Salad Bowl (Light Tahini),304,285,36.1,16.2,8.5,3.9,3.3,546,cutting
+MEAL_0342,Chicken Fajita Lettuce Cups + Peppers & Salsa,382,333,48.6,16.6,8.5,4.8,5.4,684,cutting
+MEAL_0343,Sardines in Water + Tomato & Onion Salad,205,221,24.0,6.0,9.4,2.4,2.5,401,cutting
+MEAL_0344,2% Greek Yogurt + Granola + Apple Slices,498,472,35.8,54.1,13.7,7.5,21.2,260,cutting
+MEAL_0345,Peanut Chicken Udon Noodles + Peanut Sauce,451,755,45.2,81.4,27.8,4.7,7.2,691,bulking
+MEAL_0346,Grilled Chicken Breast + Basmati Rice + Veggies,509,484,53.5,49.1,8.1,4.2,2.8,535,cutting
+MEAL_0347,Teriyaki Chicken Thighs + Jasmine Rice,438,653,33.7,79.0,23.4,1.8,11.2,830,bulking
+MEAL_0348,Steamed Edamame & Grilled Tofu Bowl + Bok Choy,250,204,20.2,12.8,6.8,5.1,2.3,266,cutting
+MEAL_0349,Volume Chicken Burrito Bowl (Cauliflower Rice + Beans),373,353,36.1,34.7,8.4,6.8,2.8,494,cutting
+MEAL_0350,Sourdough Avocado Toast + Fried Eggs + Olive Oil,274,409,18.8,33.4,23.6,6.9,2.9,492,bulking
+MEAL_0351,Chicken & Vegetable Clear Broth Soup + Boiled Egg,566,348,48.8,21.4,8.5,5.4,4.0,981,cutting
+MEAL_0352,Garlic Shrimp Stir-Fry + Zucchini Noodles,392,291,45.9,16.9,6.1,3.1,3.7,569,cutting
+MEAL_0353,Protein Oat Pancakes + Maple Syrup + Almond Butter,261,427,23.1,57.1,12.2,4.2,16.6,362,bulking
+MEAL_0354,Salmon & Cream Cheese Bagel + Scrambled Eggs,411,624,40.5,63.5,22.3,3.0,6.5,777,bulking
+MEAL_0355,Sardines in Water + Tomato & Onion Salad,195,214,25.7,6.4,9.7,2.1,2.3,395,cutting
+MEAL_0356,Turkey & Veggie Stuffed Bell Peppers,302,248,30.8,17.0,6.1,4.3,5.1,417,cutting
+MEAL_0357,Crispy Chicken Tortilla Wrap + Cheddar + Garlic Mayo,292,443,33.2,41.4,17.1,2.5,3.6,662,bulking
+MEAL_0358,Beef & Mushroom Risotto + Parmesan + Butter,495,759,44.1,85.2,26.4,3.4,3.7,1063,bulking
+MEAL_0359,Double Beef Burger + Brioche Bun + Potato Wedges,571,970,65.9,81.0,43.4,5.5,8.5,973,bulking
+MEAL_0360,Baked Ziti with Ground Turkey & Mozzarella,353,527,37.4,60.2,14.6,3.5,4.3,609,bulking
+MEAL_0361,Grilled Chicken Pesto Panini + Sweet Potato Fries,568,854,65.0,88.1,25.6,6.3,8.6,881,bulking
+MEAL_0362,Bulk Whey Smoothie (Whole Milk + Oats + PB + Honey),576,714,45.0,85.4,20.4,9.1,31.9,341,bulking
+MEAL_0363,Lentil Soup + Grilled Chicken Strips,331,280,35.1,25.2,5.7,6.8,2.1,507,cutting
+MEAL_0364,Sliced Turkey Breast Lettuce Wraps + Mustard,253,230,36.5,11.7,5.1,2.5,2.4,630,cutting
+MEAL_0365,Beef & Mushroom Risotto + Parmesan + Butter,503,770,47.4,85.9,27.5,3.4,4.1,721,bulking
+MEAL_0366,Grilled Sea Bass + Steamed Spinach + Tomatoes,386,326,46.8,10.6,10.7,3.8,4.0,483,cutting
+MEAL_0367,Crispy Baked Chicken Drumsticks + Mac & Cheese,397,640,41.9,63.7,24.5,2.3,4.5,660,bulking
+MEAL_0368,Coconut Chicken Curry + Basmati Rice,345,553,38.2,58.1,17.9,2.5,3.4,440,bulking
+MEAL_0369,Salmon & Cream Cheese Bagel + Scrambled Eggs,445,748,50.3,78.2,26.2,3.5,8.0,898,bulking
+MEAL_0370,Lean Sirloin Steak + Mixed Arugula Salad,333,372,52.5,9.7,13.6,5.0,5.0,396,cutting
+MEAL_0371,Fried Egg & Cheddar Bagel Sandwich,290,523,28.5,50.8,24.0,2.7,7.8,763,bulking
+MEAL_0372,Grilled Chicken Breast + Steamed Broccoli,316,318,55.3,9.3,6.2,4.3,1.7,404,cutting
+MEAL_0373,Minced Turkey Breast Stir-Fry + Cabbage & Carrots,394,325,44.0,22.8,7.0,7.0,5.8,516,cutting
+MEAL_0374,Teriyaki Chicken Thighs + Jasmine Rice,457,690,40.6,89.6,18.8,2.5,12.0,959,bulking
+MEAL_0375,Grilled Salmon + Basmati Rice + Avocado,327,521,33.7,52.8,18.6,4.6,1.5,340,bulking
+MEAL_0376,Poached Chicken Breast + Green Salad + Lemon,415,379,72.3,9.2,6.3,5.5,3.5,544,cutting
+MEAL_0377,Garlic Shrimp Stir-Fry + Zucchini Noodles,263,214,31.1,10.6,4.1,3.1,3.4,371,cutting
+MEAL_0378,Grilled Sea Bass + Steamed Spinach + Tomatoes,327,281,48.4,8.5,6.2,4.5,3.2,360,cutting
+MEAL_0379,Chicken Breast + White Rice + Olive Oil,560,820,79.9,84.6,18.3,2.5,0.9,569,bulking
+MEAL_0380,Chicken & Vegetable Clear Broth Soup + Boiled Egg,427,278,37.6,18.1,6.0,3.7,3.7,681,cutting
+MEAL_0381,Scrambled Eggs + Cheddar + Toast + Hashbrowns,494,822,42.4,59.0,45.0,5.0,4.3,866,bulking
+MEAL_0382,Grilled Chicken Skewers + Tabbouleh Salad,448,477,67.8,24.4,11.7,7.0,3.2,708,cutting
+MEAL_0383,Chicken & Vegetable Clear Broth Soup + Boiled Egg,313,206,27.6,11.1,4.6,3.1,2.7,482,cutting
+MEAL_0384,Grilled Chicken Pesto Panini + Sweet Potato Fries,367,518,38.4,48.7,18.3,4.9,6.1,603,bulking
+MEAL_0385,PB & Banana Triple-Decker Sandwich + Whole Milk,454,671,29.1,80.4,25.4,8.4,24.0,618,bulking
+MEAL_0386,Full-Fat Cottage Cheese + Honey + Walnuts,335,536,29.4,31.5,31.0,2.9,26.0,567,bulking
+MEAL_0387,Garlic Shrimp Stir-Fry + Zucchini Noodles,443,380,59.5,17.2,6.9,4.4,4.9,678,cutting
+MEAL_0388,Lean Beef Stir-Fry + Brown Rice + Broccoli,363,378,36.4,35.4,10.4,4.7,2.9,558,cutting
+MEAL_0389,Overnight Oats Bulk Jar (Oats + Whole Milk + Whey + Walnuts),533,749,40.3,85.1,27.1,10.0,19.1,288,bulking
+MEAL_0390,Grilled Prawns + Roasted Bell Peppers & Onion,328,272,45.2,14.3,4.5,3.4,5.1,517,cutting
+MEAL_0391,Tuna Salad + Cucumber + Lemon Olive Oil Dressing,205,183,27.0,6.0,5.6,2.1,2.1,403,cutting
+MEAL_0392,Beef Kofta Sandwich + Tahini + Baladi Bread,390,685,47.4,52.2,32.2,4.8,3.3,877,bulking
+MEAL_0393,Low-Fat Quark + Blueberries + Flaxseeds,359,220,29.8,16.6,3.7,3.8,10.3,133,cutting
+MEAL_0394,Grilled Sea Bass + Steamed Spinach + Tomatoes,372,318,48.8,10.6,9.3,5.1,2.9,468,cutting
+MEAL_0395,Tuna & Chickpea Mediterranean Bowl,506,552,56.9,56.1,11.9,11.0,5.5,758,cutting
+MEAL_0396,Turkey Meatballs + Zucchini & Whole Wheat Pasta,500,495,49.2,47.6,10.9,9.2,5.7,748,cutting
+MEAL_0397,Protein Oat Pancakes + Maple Syrup + Almond Butter,281,443,23.7,62.7,12.1,4.5,18.5,319,bulking
+MEAL_0398,Double Beef Burger + Brioche Bun + Potato Wedges,493,797,50.3,72.9,34.5,3.6,9.7,956,bulking
+MEAL_0399,Sourdough Avocado Toast + Fried Eggs + Olive Oil,250,434,19.4,36.6,23.2,5.6,2.4,533,bulking
+MEAL_0400,Grilled Salmon + Steamed Kale & Zucchini,238,272,28.5,8.0,13.3,3.2,2.4,289,cutting
+MEAL_0401,"Protein Energy Balls (Oats, Peanut Butter, Dates, Whey)",176,379,19.2,39.3,17.2,5.9,28.0,155,bulking
+MEAL_0402,"Protein Energy Balls (Oats, Peanut Butter, Dates, Whey)",162,369,12.7,47.5,14.4,6.3,24.6,126,bulking
+MEAL_0403,Poached Chicken Breast + Green Salad + Lemon,414,380,64.5,12.6,6.8,4.3,2.6,481,cutting
+MEAL_0404,0% Greek Yogurt Bowl + Strawberries + Chia,358,192,25.2,16.9,2.7,4.8,12.1,103,cutting
+MEAL_0405,Volume Chicken Burrito Bowl (Cauliflower Rice + Beans),561,512,54.3,50.9,10.6,12.2,4.8,751,cutting
+MEAL_0406,Cottage Cheese + Banana + Sliced Almonds,409,445,37.0,42.1,13.5,5.5,20.7,596,cutting
+MEAL_0407,Chicken Caesar Salad (Greek Yogurt Dressing),400,358,52.2,10.0,13.8,4.4,3.8,571,cutting
+MEAL_0408,Baked Haddock + Mashed Cauliflower + Peas,398,311,44.2,20.3,5.6,6.5,5.7,385,cutting
+MEAL_0409,Tofu & Cashew Stir-Fry + Jasmine Rice,553,795,33.8,99.9,28.6,8.2,9.4,850,bulking
+MEAL_0410,Baked Lean Chicken Kofta + Grilled Eggplant,301,261,39.6,10.7,7.6,5.5,3.2,411,cutting
+MEAL_0411,Tuna Melt Panini with Mozzarella & Mayo,238,390,29.3,33.3,15.4,1.6,3.2,572,bulking
+MEAL_0412,Sirloin Steak + Mashed Potatoes + Butter,359,505,39.2,47.0,17.0,2.8,2.5,490,bulking
+MEAL_0413,Boiled Eggs + Cucumber & Tomato Plate,197,179,14.9,6.5,10.1,1.8,2.9,178,cutting
+MEAL_0414,Grilled Sirloin + Baked Sweet Potato + Salad,384,425,38.2,38.5,12.4,5.2,7.3,469,cutting
+MEAL_0415,Baked Lean Chicken Kofta + Grilled Eggplant,328,339,49.0,15.4,9.1,6.6,3.6,486,cutting
+MEAL_0416,Chicken Breast + White Rice + Olive Oil,380,543,40.4,70.0,12.0,1.8,0.8,402,bulking
+MEAL_0417,Boiled Eggs + Cucumber & Tomato Plate,236,234,17.4,7.4,14.7,2.3,3.6,237,cutting
+MEAL_0418,Whole Wheat Chicken Wrap + Greek Yogurt Sauce,321,393,42.7,31.5,12.1,3.9,3.4,661,cutting
+MEAL_0419,Chicken Shawarma Salad Bowl (Light Tahini),311,294,38.5,13.5,9.7,4.6,3.2,529,cutting
+MEAL_0420,Sliced Turkey Breast Lettuce Wraps + Mustard,234,211,35.2,8.1,3.7,2.3,1.8,622,cutting
+MEAL_0421,Grilled Chicken Breast + Steamed Broccoli,382,320,49.8,13.5,7.6,4.6,2.5,563,cutting
+MEAL_0422,Roasted Chicken Thighs + White Rice,289,411,36.6,37.3,13.7,0.8,0.3,409,bulking
+MEAL_0423,Minced Turkey Breast Stir-Fry + Cabbage & Carrots,389,320,43.9,18.1,9.0,5.3,5.1,516,cutting
+MEAL_0424,Grilled Salmon + Steamed Kale & Zucchini,351,383,35.5,13.8,21.2,5.8,3.4,393,cutting
+MEAL_0425,Crispy Chicken Tortilla Wrap + Cheddar + Garlic Mayo,406,632,45.7,55.9,25.0,3.6,4.1,931,bulking
+MEAL_0426,Crispy Chicken Tortilla Wrap + Cheddar + Garlic Mayo,353,579,35.8,46.6,26.2,3.2,3.4,905,bulking
+MEAL_0427,Rice Cakes + Boiled Eggs + Avocado,232,288,19.3,22.3,15.2,3.8,1.3,339,cutting
+MEAL_0428,Peanut Chicken Udon Noodles + Peanut Sauce,349,538,34.1,66.6,14.6,4.1,6.7,700,bulking
+MEAL_0429,Whole Wheat Toast + Scrambled Eggs + Avocado,335,457,27.9,31.8,24.4,6.4,3.0,400,cutting
+MEAL_0430,Teriyaki Chicken Thighs + Jasmine Rice,358,498,31.8,63.0,12.8,1.7,9.1,629,bulking
+MEAL_0431,Sirloin Steak + Mashed Potatoes + Butter,476,766,54.0,54.6,36.9,4.4,3.1,566,bulking
+MEAL_0432,Scrambled Egg Whites + Smoked Salmon,306,210,35.9,2.9,6.8,0.5,0.5,741,cutting
+MEAL_0433,Grilled Kofta + Tahini + Rice + Pita Bread,476,685,48.3,77.2,20.1,4.8,3.2,845,bulking
+MEAL_0434,Grilled Sirloin + Baked Sweet Potato + Salad,599,587,54.8,50.2,17.9,7.2,10.6,660,cutting
+MEAL_0435,Double Beef Burger + Brioche Bun + Potato Wedges,642,1050,73.3,104.9,38.9,5.7,9.9,1279,bulking
+MEAL_0436,Grilled Salmon + Steamed Kale & Zucchini,331,366,36.2,11.4,20.1,5.2,2.8,452,cutting
+MEAL_0437,Baked Ziti with Ground Turkey & Mozzarella,492,662,47.2,70.5,21.6,5.1,5.9,946,bulking
+MEAL_0438,Steak Fajita Rice Bowl + Beans + Cheese,413,571,40.2,67.2,16.5,5.6,3.6,801,bulking
+MEAL_0439,Chicken Fajita Lettuce Cups + Peppers & Salsa,262,268,37.3,13.0,6.1,3.2,4.3,469,cutting
+MEAL_0440,Low-Fat Kefir + Whey Isolate + Raspberries,352,245,37.5,20.1,4.4,5.0,9.3,183,cutting
+MEAL_0441,Steamed Edamame & Grilled Tofu Bowl + Bok Choy,260,206,20.8,14.7,6.4,5.1,2.4,314,cutting
+MEAL_0442,Large Beef & Bean Burrito with Cheese & Guac,509,779,52.0,82.1,27.1,8.9,4.3,967,bulking
+MEAL_0443,Grilled Salmon + Basmati Rice + Avocado,365,485,37.4,46.2,17.2,5.6,1.3,337,bulking
+MEAL_0444,Grilled Chicken Breast + Boiled Potatoes,392,385,50.2,35.6,5.1,4.5,1.6,497,cutting
+MEAL_0445,Roast Chicken Leg Quarters + Sweet Potato Mash + Butter,613,892,55.2,67.2,45.3,6.1,11.5,777,bulking
+MEAL_0446,Beef Stroganoff + Egg Noodles,363,563,35.8,58.5,21.0,2.2,3.9,588,bulking
+MEAL_0447,Grilled Chicken Burger on Whole Bun (No Mayo),439,531,57.0,49.5,12.9,4.7,5.4,776,cutting
+MEAL_0448,Baked Haddock + Mashed Cauliflower + Peas,462,374,55.9,24.5,4.7,7.1,5.3,509,cutting
+MEAL_0449,Grilled Chicken Skewers + Tabbouleh Salad,256,226,30.5,15.1,5.5,3.4,1.6,350,cutting
+MEAL_0450,Beef & Mushroom Risotto + Parmesan + Butter,465,726,42.3,83.3,24.6,2.9,3.1,812,bulking
+MEAL_0451,Full-Fat Greek Yogurt + Granola + Honey,330,502,18.7,60.0,23.0,4.8,22.1,201,bulking
+MEAL_0452,Whey Isolate Shake in Water + Green Apple,326,186,21.8,21.5,1.6,3.6,12.7,142,cutting
+MEAL_0453,Scrambled Eggs + Cheddar + Toast + Hashbrowns,419,631,38.5,60.0,27.8,3.2,4.0,735,bulking
+MEAL_0454,Lean Beef Stir-Fry + Brown Rice + Broccoli,293,321,26.4,28.9,9.8,4.0,2.2,353,cutting
+MEAL_0455,Double Tuna & Avocado Rice Bowl + Sesame Oil,466,709,50.2,69.0,26.0,5.6,2.6,693,bulking
+MEAL_0456,Grilled Chicken Breast + Steamed Broccoli,387,388,67.5,12.6,8.2,5.4,2.7,466,cutting
+MEAL_0457,Mass Gainer Oats (Oats + Whole Milk + Banana + PB),612,961,36.9,126.8,33.7,12.6,31.7,395,bulking
+MEAL_0458,Grilled Chicken Burger on Whole Bun (No Mayo),250,294,29.7,24.0,7.5,3.0,3.0,475,cutting
+MEAL_0459,Scrambled Egg Whites + Smoked Salmon,370,262,41.4,4.0,8.6,0.7,0.5,844,cutting
+MEAL_0460,Overnight Oats Bulk Jar (Oats + Whole Milk + Whey + Walnuts),401,546,32.7,61.3,20.9,7.8,14.2,281,bulking
+MEAL_0461,Chicken Caesar Salad (Greek Yogurt Dressing),441,425,58.3,15.4,15.2,4.2,4.1,721,cutting
+MEAL_0462,Beef Meatballs + Mashed Sweet Potatoes + Olive Oil,556,807,51.1,75.1,33.6,6.9,12.3,877,bulking
+MEAL_0463,Low-Fat Kefir + Whey Isolate + Raspberries,292,215,30.5,16.3,2.7,3.4,8.8,152,cutting
+MEAL_0464,Teriyaki Chicken Thighs + Jasmine Rice,584,857,59.3,98.1,26.7,2.7,16.2,1108,bulking
+MEAL_0465,Chicken Fajita Lettuce Cups + Peppers & Salsa,385,390,58.5,17.5,8.9,5.2,5.1,548,cutting
+MEAL_0466,Scrambled Eggs + Cheddar + Toast + Hashbrowns,389,632,35.2,51.7,31.6,3.5,4.4,661,bulking
+MEAL_0467,Full-Fat Cottage Cheese + Honey + Walnuts,320,469,30.3,26.3,27.1,2.7,24.0,485,bulking
+MEAL_0468,Peanut Chicken Udon Noodles + Peanut Sauce,487,704,51.0,80.8,20.1,4.7,9.1,807,bulking
+MEAL_0469,Roasted Chicken Thighs + White Rice,348,479,33.5,44.4,17.9,1.3,0.5,472,bulking
+MEAL_0470,Large Beef & Bean Burrito with Cheese & Guac,637,901,56.4,105.7,27.1,12.4,5.7,1029,bulking
+MEAL_0471,Chicken Biryani Bowl with Spiced Rice & Cashews,540,715,47.5,89.7,18.6,3.9,5.2,764,bulking
+MEAL_0472,Grilled Sea Bass + Steamed Spinach + Tomatoes,347,308,43.1,9.4,9.3,4.2,3.3,408,cutting
+MEAL_0473,Grilled Chicken Breast + Basmati Rice + Veggies,541,560,63.1,50.7,9.5,4.4,3.0,570,cutting
+MEAL_0474,Grilled Chicken Breast + Boiled Potatoes,340,362,43.7,33.8,5.4,4.9,1.6,369,cutting
+MEAL_0475,Grilled Chicken Pesto Panini + Sweet Potato Fries,428,611,48.2,51.4,22.3,4.5,7.2,768,bulking
+MEAL_0476,Baked Lean Chicken Kofta + Grilled Eggplant,242,241,34.4,9.7,6.8,3.7,3.2,373,cutting
+MEAL_0477,Shawarma Rice Platter + Yellow Rice + Garlic Sauce,571,893,61.1,102.5,26.7,3.1,3.7,997,bulking
+MEAL_0478,Baked Ziti with Ground Turkey & Mozzarella,502,753,47.8,89.7,22.8,4.9,7.2,857,bulking
+MEAL_0479,Grilled Tilapia + Cauliflower Rice + Green Beans,350,261,42.5,13.9,4.1,6.3,3.7,422,cutting
+MEAL_0480,Sirloin Steak + Mashed Potatoes + Butter,364,551,46.7,46.5,20.9,2.9,2.4,481,bulking
+MEAL_0481,Mass Gainer Oats (Oats + Whole Milk + Banana + PB),623,904,44.9,115.5,30.0,13.4,29.9,368,bulking
+MEAL_0482,0% Greek Yogurt Bowl + Strawberries + Chia,317,183,23.5,19.8,2.2,4.0,11.6,97,cutting
+MEAL_0483,Turkey Meatballs + Zucchini & Whole Wheat Pasta,442,452,50.4,41.9,8.3,7.4,5.4,456,cutting
+MEAL_0484,Chicken Caesar Salad (Greek Yogurt Dressing),276,271,35.6,9.2,9.5,2.8,2.5,541,cutting
+MEAL_0485,Turkey & Veggie Stuffed Bell Peppers,491,386,48.7,27.4,9.1,8.6,8.5,626,cutting
+MEAL_0486,Tofu & Cashew Stir-Fry + Jasmine Rice,420,544,29.4,62.4,19.1,5.0,7.4,570,bulking
+MEAL_0487,Loaded Baked Potato + Ground Beef + Cheddar + Sour Cream,571,827,53.1,69.1,40.4,7.6,5.4,788,bulking
+MEAL_0488,Full-Fat Greek Yogurt + Granola + Honey,421,561,24.8,65.6,23.5,5.3,38.5,238,bulking
+MEAL_0489,Volume Chicken Burrito Bowl (Cauliflower Rice + Beans),626,565,56.4,62.2,10.9,12.8,5.6,751,cutting
+MEAL_0490,Roast Chicken Leg Quarters + Sweet Potato Mash + Butter,614,945,58.6,84.0,40.8,6.4,12.4,827,bulking
+MEAL_0491,Turkey Meatballs + Zucchini & Whole Wheat Pasta,442,493,45.6,49.7,12.4,7.3,5.2,584,cutting
+MEAL_0492,Baked Haddock + Mashed Cauliflower + Peas,244,180,24.0,12.9,2.7,3.4,3.6,254,cutting
+MEAL_0493,Turkey & Veggie Stuffed Bell Peppers,282,242,29.3,16.5,5.7,3.7,5.5,348,cutting
+MEAL_0494,Rice Cakes + Boiled Eggs + Avocado,205,255,15.4,16.5,14.7,3.2,0.9,342,cutting
+MEAL_0495,2% Greek Yogurt + Granola + Apple Slices,396,411,29.8,49.3,10.9,4.4,17.4,189,cutting
+MEAL_0496,Cheddar Cheese Omelet + Buttered White Toast,294,439,26.3,37.7,20.6,1.7,3.1,677,bulking
+MEAL_0497,Oats Cooked in Water + Whey + Cinnamon,400,403,30.7,49.7,7.1,6.4,2.3,270,cutting
+MEAL_0498,Sardines in Olive Oil + Sourdough + Avocado,336,524,27.5,43.9,27.5,5.7,2.1,520,bulking
+MEAL_0499,Baked Ziti with Ground Turkey & Mozzarella,441,634,43.7,63.0,22.5,5.1,4.9,771,bulking
+MEAL_0500,Shakshuka (3 Eggs + Tomato Sauce) + Pita Bread,321,329,18.1,35.8,13.7,4.1,4.6,564,cutting
+MEAL_0501,Chicken Biryani Bowl with Spiced Rice & Cashews,384,559,33.7,58.5,20.2,3.1,3.5,489,bulking
+MEAL_0502,Mass Gainer Oats (Oats + Whole Milk + Banana + PB),343,465,26.2,54.7,16.0,4.3,18.5,230,bulking
+MEAL_0503,Tuna Salad + Cucumber + Lemon Olive Oil Dressing,213,197,28.8,6.6,5.9,2.6,2.2,337,cutting
+MEAL_0504,Tuna Salad + Cucumber + Lemon Olive Oil Dressing,219,202,32.7,6.4,5.9,2.6,2.9,386,cutting
+MEAL_0505,Sliced Turkey Breast Lettuce Wraps + Mustard,270,243,41.7,10.9,5.1,3.7,2.4,774,cutting
+MEAL_0506,Coconut Chicken Curry + Basmati Rice,627,883,51.3,89.5,36.8,4.7,6.6,758,bulking
+MEAL_0507,Pesto Chicken Pasta with Pine Nuts & Olive Oil,488,858,62.3,81.4,31.4,6.1,3.5,720,bulking
+MEAL_0508,Whey Isolate Shake in Water + Green Apple,354,208,26.4,22.4,1.3,4.0,12.0,165,cutting
+MEAL_0509,Banana Oat Smoothie (Whole Milk + Banana + Oats + PB),555,664,26.3,87.9,25.8,9.1,29.1,237,bulking
+MEAL_0510,Grilled Salmon + Basmati Rice + Avocado,369,592,39.1,56.9,23.2,4.6,1.4,421,bulking
+MEAL_0511,Oats Cooked in Water + Whey + Cinnamon,228,208,20.9,27.4,2.8,3.3,1.5,175,cutting
+MEAL_0512,Steamed Edamame & Grilled Tofu Bowl + Bok Choy,252,235,21.6,19.1,7.2,4.9,2.1,326,cutting
+MEAL_0513,Whole Wheat Chicken Wrap + Greek Yogurt Sauce,462,571,63.6,47.7,15.5,7.3,3.7,743,cutting
+MEAL_0514,Sliced Turkey Breast Lettuce Wraps + Mustard,247,232,39.4,9.4,4.6,3.1,2.2,687,cutting
+MEAL_0515,Peanut Chicken Udon Noodles + Peanut Sauce,407,672,47.1,76.0,20.6,4.5,7.7,802,bulking
+MEAL_0516,Whole Wheat Toast + Scrambled Eggs + Avocado,376,500,27.2,37.5,26.7,7.8,3.2,588,cutting
+MEAL_0517,Beef Meatballs + Mashed Sweet Potatoes + Olive Oil,517,695,53.5,63.6,25.7,6.3,9.4,686,bulking
+MEAL_0518,Volume Chicken Burrito Bowl (Cauliflower Rice + Beans),561,479,55.3,45.0,10.6,12.9,4.7,634,cutting
+MEAL_0519,Cheddar Cheese Omelet + Buttered White Toast,223,385,21.6,23.7,21.8,0.8,2.3,516,bulking
+MEAL_0520,Minced Turkey Breast Stir-Fry + Cabbage & Carrots,407,362,50.4,20.5,9.3,6.6,5.1,638,cutting
+MEAL_0521,Rice Cakes + Boiled Eggs + Avocado,146,164,10.7,13.6,8.2,3.1,0.6,231,cutting
+MEAL_0522,Grilled Lamb Chops + Couscous + Olive Oil,477,714,45.7,68.4,30.3,3.6,2.0,687,bulking
+MEAL_0523,PB & Banana Triple-Decker Sandwich + Whole Milk,424,693,27.8,88.5,26.5,9.7,24.7,538,bulking
+MEAL_0524,Scrambled Eggs + Cheddar + Toast + Hashbrowns,520,729,41.1,71.9,31.5,5.3,5.6,1015,bulking
+MEAL_0525,Salmon Fillet + Quinoa + Steamed Asparagus,429,491,44.6,39.4,18.4,6.1,2.6,367,cutting
+MEAL_0526,0% Greek Yogurt Bowl + Strawberries + Chia,346,188,23.4,19.7,2.1,4.9,11.8,106,cutting
+MEAL_0527,Overnight Oats Bulk Jar (Oats + Whole Milk + Whey + Walnuts),316,485,27.5,59.3,16.6,4.5,12.3,173,bulking
+MEAL_0528,Salmon & Cream Cheese Bagel + Scrambled Eggs,303,437,30.7,51.5,11.8,2.6,6.2,674,bulking
+MEAL_0529,2% Greek Yogurt + Granola + Apple Slices,291,300,19.9,36.3,8.3,3.8,11.8,139,cutting
+MEAL_0530,Oats Cooked in Water + Whey + Cinnamon,395,377,35.5,44.3,5.9,5.1,2.7,280,cutting
+MEAL_0531,Grilled Chicken Breast + Boiled Potatoes,271,293,37.8,27.2,3.4,4.0,1.3,310,cutting
+MEAL_0532,Sardines in Water + Tomato & Onion Salad,327,341,33.2,9.3,18.1,3.4,3.7,653,cutting
+MEAL_0533,Steak Fajita Rice Bowl + Beans + Cheese,502,724,51.4,72.7,23.2,8.1,4.1,763,bulking
+MEAL_0534,Pesto Chicken Pasta with Pine Nuts & Olive Oil,323,513,34.7,49.7,19.3,3.6,2.6,579,bulking
+MEAL_0535,Grilled Chicken Breast + Basmati Rice + Veggies,330,323,33.8,33.6,6.1,2.7,1.5,312,cutting
+MEAL_0536,Chicken Caesar Salad (Greek Yogurt Dressing),431,431,59.0,16.3,12.9,4.3,3.9,595,cutting
+MEAL_0537,Tuna Salad + Cucumber + Lemon Olive Oil Dressing,296,266,42.2,8.7,7.1,3.6,3.4,532,cutting
+MEAL_0538,Grilled Chicken Skewers + Tabbouleh Salad,449,432,57.2,26.4,11.0,5.2,3.3,622,cutting
+MEAL_0539,Crispy Baked Chicken Drumsticks + Mac & Cheese,633,866,67.8,84.8,27.7,3.7,7.5,1194,bulking
+MEAL_0540,Double Tuna & Avocado Rice Bowl + Sesame Oil,491,719,55.0,77.4,20.5,6.3,2.2,606,bulking
+MEAL_0541,Beef & Mushroom Risotto + Parmesan + Butter,599,954,55.6,114.4,29.8,4.3,4.7,1047,bulking
+MEAL_0542,Rice Cakes + Boiled Eggs + Avocado,208,256,18.3,17.5,11.2,3.3,1.0,286,cutting
+MEAL_0543,Tuna & Chickpea Mediterranean Bowl,500,508,46.9,42.5,17.4,10.7,5.5,637,cutting
+MEAL_0544,Tofu & Cashew Stir-Fry + Jasmine Rice,422,573,29.0,63.3,23.2,5.1,8.4,674,bulking
+MEAL_0545,Spaghetti Bolognese (Pasta + Ground Beef 85/15),629,1115,73.1,130.7,34.0,6.3,8.5,913,bulking
+MEAL_0546,Beef Meatballs + Mashed Sweet Potatoes + Olive Oil,355,510,31.4,51.5,20.6,4.3,7.9,520,bulking
+MEAL_0547,Steak Fajita Rice Bowl + Beans + Cheese,554,870,61.5,91.3,29.5,7.2,4.9,858,bulking
+MEAL_0548,Whole Wheat Toast + Scrambled Eggs + Avocado,251,298,19.7,24.1,14.5,6.1,2.2,298,cutting
+MEAL_0549,Whole Wheat Toast + Scrambled Eggs + Avocado,361,413,25.9,28.3,23.4,8.4,2.9,471,cutting
+MEAL_0550,Full-Fat Greek Yogurt + Granola + Honey,280,453,19.5,54.0,17.3,4.8,21.3,157,bulking
+MEAL_0551,Whey Isolate Shake in Water + Green Apple,364,168,22.2,15.8,1.4,4.0,13.2,166,cutting
+MEAL_0552,Chicken Biryani Bowl with Spiced Rice & Cashews,453,614,41.4,78.0,14.7,3.2,3.8,616,bulking
+MEAL_0553,Honey Garlic Salmon + Noodles + Sesame Seeds,323,437,29.0,47.0,15.6,1.9,7.3,517,cutting
+MEAL_0554,Beef Kofta Sandwich + Tahini + Baladi Bread,345,541,42.9,45.3,21.3,4.0,2.6,765,bulking
+MEAL_0555,Chicken Alfredo Pasta with Cream & Parmesan,465,788,52.4,79.9,29.2,3.6,4.7,873,bulking
+MEAL_0556,PB & Banana Triple-Decker Sandwich + Whole Milk,301,518,20.7,66.0,18.7,6.7,14.5,338,bulking
+MEAL_0557,Bulk Whey Smoothie (Whole Milk + Oats + PB + Honey),391,540,35.6,59.7,17.8,6.5,21.6,290,cutting
+MEAL_0558,Mass Gainer Oats (Oats + Whole Milk + Banana + PB),633,977,45.7,116.1,36.6,11.1,30.9,406,bulking
+MEAL_0559,"Trail Mix Bowl (Almonds, Walnuts, Dark Choc, Raisins)",109,423,11.0,35.9,25.4,4.9,19.9,77,bulking
+MEAL_0560,"Trail Mix Bowl (Almonds, Walnuts, Dark Choc, Raisins)",161,614,15.7,54.9,37.3,10.4,34.9,105,bulking
+MEAL_0561,Beef Stroganoff + Egg Noodles,631,987,61.5,106.6,34.9,3.7,4.9,1028,bulking
+MEAL_0562,Low-Fat Cottage Cheese + Bell Peppers & Tomato,291,194,23.7,12.2,4.9,3.1,5.3,522,cutting
+MEAL_0563,Chicken & Vegetable Clear Broth Soup + Boiled Egg,447,278,40.3,16.7,5.8,4.0,3.3,698,cutting
+MEAL_0564,Tuna & Chickpea Mediterranean Bowl,521,550,51.2,47.5,16.4,10.2,4.9,708,cutting
+MEAL_0565,Beef Meatballs + Mashed Sweet Potatoes + Olive Oil,332,516,34.9,47.4,19.8,4.4,6.3,499,bulking
+MEAL_0566,Poached Chicken Breast + Green Salad + Lemon,252,221,37.9,5.6,5.3,3.1,2.3,319,cutting
+MEAL_0567,Grilled Chicken Skewers + Tabbouleh Salad,377,361,49.7,21.9,9.3,5.7,2.9,460,cutting
+MEAL_0568,Spaghetti Bolognese (Pasta + Ground Beef 85/15),492,868,52.2,94.6,30.5,5.5,7.6,721,bulking
+MEAL_0569,Cottage Cheese + Banana + Sliced Almonds,327,349,25.3,33.0,13.0,4.0,15.8,405,cutting
+MEAL_0570,Cottage Cheese & Almond Butter Pancakes + Banana,500,754,40.2,87.1,26.4,7.7,27.7,582,bulking
+MEAL_0571,Grilled Halloumi & Chicken Rice Bowl + Tahini,375,551,36.4,54.4,21.4,3.1,2.4,640,bulking
+MEAL_0572,Chicken Fajita Lettuce Cups + Peppers & Salsa,277,267,41.6,13.4,5.4,2.8,4.6,471,cutting
+MEAL_0573,High-Protein Chicken & Red Lentil Stew,379,415,38.3,44.4,7.3,8.0,3.4,562,cutting
+MEAL_0574,High-Protein Chicken & Red Lentil Stew,403,378,42.6,37.7,5.5,9.0,3.6,533,cutting
+MEAL_0575,Crispy Baked Chicken Drumsticks + Mac & Cheese,364,584,36.4,54.0,25.4,2.1,5.0,695,bulking
+MEAL_0576,Grilled Salmon + Basmati Rice + Avocado,473,704,50.7,65.4,26.8,6.2,2.1,421,bulking
+MEAL_0577,Tuna Melt Panini with Mozzarella & Mayo,276,402,34.6,30.7,17.4,1.9,3.3,668,bulking
+MEAL_0578,Grilled Chicken Breast + Steamed Broccoli,442,405,69.0,12.5,9.3,5.7,3.1,542,cutting
+MEAL_0579,Chicken Alfredo Pasta with Cream & Parmesan,550,942,66.0,86.3,36.6,3.7,5.5,1034,bulking
+MEAL_0580,Tuna Melt Panini with Mozzarella & Mayo,339,542,35.4,46.7,23.8,2.8,4.2,842,bulking
+MEAL_0581,Granola Bar + Whey Shake with Whole Milk,466,526,43.8,51.5,15.0,3.9,27.6,312,cutting
+MEAL_0582,Teriyaki Chicken Thighs + Jasmine Rice,407,579,38.6,63.2,18.6,2.0,11.2,723,bulking
+MEAL_0583,Spaghetti Bolognese (Pasta + Ground Beef 85/15),337,548,36.9,59.7,17.3,3.4,4.6,607,bulking
+MEAL_0584,Grilled Chicken Pesto Panini + Sweet Potato Fries,331,471,33.8,43.4,19.1,4.5,5.4,616,bulking
+MEAL_0585,Grilled Prawns + Roasted Bell Peppers & Onion,290,227,34.4,13.9,3.5,2.9,4.4,416,cutting
+MEAL_0586,Baked Lean Chicken Kofta + Grilled Eggplant,230,216,31.4,10.0,6.3,4.2,3.0,328,cutting
+MEAL_0587,Overnight Oats Bulk Jar (Oats + Whole Milk + Whey + Walnuts),418,601,36.0,63.2,22.6,6.2,13.7,265,bulking
+MEAL_0588,Beef Lasagna + Side Garlic Bread,430,685,44.4,67.8,26.4,3.2,6.7,915,bulking
+MEAL_0589,Sliced Turkey Breast Lettuce Wraps + Mustard,177,162,25.6,5.0,3.6,1.6,1.6,475,cutting
+MEAL_0590,Loaded Baked Potato + Ground Beef + Cheddar + Sour Cream,381,546,39.6,56.2,18.6,4.6,3.8,537,bulking
+MEAL_0591,Roasted Chicken Thighs + White Rice,324,443,38.6,40.7,14.0,1.0,0.4,522,bulking
+MEAL_0592,Whole Wheat Toast + Scrambled Eggs + Avocado,443,519,33.2,36.8,26.5,7.9,4.1,676,cutting
+MEAL_0593,Grilled Salmon + Basmati Rice + Avocado,562,778,53.8,61.6,34.8,5.5,2.8,585,bulking
+MEAL_0594,Shakshuka (3 Eggs + Tomato Sauce) + Pita Bread,482,503,28.8,51.3,20.0,5.2,6.9,763,cutting
+MEAL_0595,"Protein Energy Balls (Oats, Peanut Butter, Dates, Whey)",238,554,26.3,53.2,25.6,7.6,34.1,226,bulking
+MEAL_0596,Chicken Alfredo Pasta with Cream & Parmesan,343,617,42.7,56.1,25.3,2.2,3.6,616,bulking
+MEAL_0597,Hummus + Olive Oil + Pita Bread Platter,330,534,15.5,61.5,25.9,10.6,2.8,594,bulking
+MEAL_0598,Full-Fat Greek Yogurt + Granola + Honey,298,490,21.0,48.6,23.2,5.2,18.6,191,bulking
+MEAL_0599,Salmon Fillet + Quinoa + Steamed Asparagus,509,582,49.8,45.0,22.1,6.7,2.8,504,cutting
+MEAL_0600,Scrambled Egg Whites + Smoked Salmon,399,320,50.7,3.5,11.5,0.7,0.7,848,cutting
+MEAL_0601,Fried Egg & Cheddar Bagel Sandwich,201,372,18.6,38.1,17.0,1.7,5.5,532,bulking
+MEAL_0602,Cottage Cheese & Almond Butter Pancakes + Banana,502,742,43.2,85.3,26.4,9.0,24.8,614,bulking
+MEAL_0603,Honey Garlic Salmon + Noodles + Sesame Seeds,440,716,38.5,88.4,22.7,2.4,12.8,663,bulking
+MEAL_0604,Grilled Chicken Breast + Basmati Rice + Veggies,395,410,50.5,37.5,6.5,3.5,1.9,443,cutting
+MEAL_0605,Grilled Tilapia + Cauliflower Rice + Green Beans,368,326,50.8,14.1,6.0,6.5,3.4,361,cutting
+MEAL_0606,Beef Lasagna + Side Garlic Bread,432,701,43.3,72.9,25.9,3.3,7.3,980,bulking
+MEAL_0607,Poached Chicken Breast + Green Salad + Lemon,329,316,59.4,8.5,5.2,3.8,2.5,362,cutting
+MEAL_0608,Large Beef & Bean Burrito with Cheese & Guac,500,753,42.9,78.1,29.4,9.7,4.2,893,bulking
+MEAL_0609,Cottage Cheese + Banana + Sliced Almonds,328,330,23.9,29.5,13.2,4.4,13.9,461,cutting
+MEAL_0610,Tuna Salad + Cucumber + Lemon Olive Oil Dressing,222,206,29.1,6.8,5.7,2.5,2.7,345,cutting
+MEAL_0611,Beef & Mushroom Risotto + Parmesan + Butter,393,514,35.6,54.0,18.3,2.7,3.3,667,bulking
+MEAL_0612,Mass Gainer Oats (Oats + Whole Milk + Banana + PB),575,877,39.0,118.6,27.8,9.4,28.8,334,bulking
+MEAL_0613,Scrambled Egg Whites + Smoked Salmon,271,195,32.5,2.5,5.1,0.4,0.4,631,cutting
+MEAL_0614,Grilled Halloumi & Chicken Rice Bowl + Tahini,486,777,46.2,68.8,33.9,3.4,3.9,1061,bulking
+MEAL_0615,Sardines in Olive Oil + Sourdough + Avocado,365,587,31.1,53.4,27.6,6.3,2.4,502,bulking
+MEAL_0616,Tuna & White Bean Mediterranean Salad,269,251,31.7,21.7,4.0,5.6,1.0,445,cutting
+MEAL_0617,Double Beef Burger + Brioche Bun + Potato Wedges,545,855,62.0,71.0,36.8,5.4,10.0,1090,bulking
+MEAL_0618,Tofu & Cashew Stir-Fry + Jasmine Rice,596,880,42.4,102.5,33.4,6.7,9.1,857,bulking
+MEAL_0619,Sirloin Steak + Mashed Potatoes + Butter,372,448,34.2,38.4,17.7,3.8,2.9,558,bulking
+MEAL_0620,Grilled Prawns + Roasted Bell Peppers & Onion,295,227,37.1,11.9,3.0,3.3,4.3,507,cutting
+MEAL_0621,Roast Chicken Leg Quarters + Sweet Potato Mash + Butter,445,776,44.8,63.3,39.3,5.0,7.9,539,bulking
+MEAL_0622,Double Beef Burger + Brioche Bun + Potato Wedges,378,561,39.7,51.5,22.2,3.9,7.7,846,bulking
+MEAL_0623,Honey Garlic Salmon + Noodles + Sesame Seeds,461,748,43.5,81.5,26.5,3.6,12.0,863,bulking
+MEAL_0624,Baked Ziti with Ground Turkey & Mozzarella,548,787,57.2,91.2,24.1,5.4,7.3,1022,bulking
+MEAL_0625,Whey Isolate Shake in Water + Green Apple,353,194,24.8,19.9,1.5,4.1,16.0,171,cutting
+MEAL_0626,Turkey Meatballs + Zucchini & Whole Wheat Pasta,501,533,55.6,48.8,13.8,7.2,4.6,674,cutting
+MEAL_0627,Grilled Chicken Pesto Panini + Sweet Potato Fries,329,495,34.6,48.6,18.5,3.9,5.2,547,bulking
+MEAL_0628,Spaghetti Bolognese (Pasta + Ground Beef 85/15),496,731,45.2,83.4,22.9,5.3,8.0,796,bulking
+MEAL_0629,Creamy Garlic Shrimp Risotto + Parmesan,380,543,29.4,69.1,15.5,2.2,2.6,598,bulking
+MEAL_0630,Rice Cakes + Boiled Eggs + Avocado,179,228,15.0,18.2,10.2,3.4,0.8,269,cutting
+MEAL_0631,Salmon & Cream Cheese Bagel + Scrambled Eggs,363,564,39.5,54.8,20.1,2.9,7.0,808,bulking
+MEAL_0632,Creamy Garlic Shrimp Risotto + Parmesan,521,751,43.8,80.9,26.7,2.3,3.5,776,bulking
+MEAL_0633,Peanut Chicken Udon Noodles + Peanut Sauce,458,736,48.1,81.9,24.9,4.0,8.1,838,bulking
+MEAL_0634,Steamed Edamame & Grilled Tofu Bowl + Bok Choy,445,393,39.1,27.5,15.3,8.8,4.0,588,cutting
+MEAL_0635,Baked Lean Chicken Kofta + Grilled Eggplant,313,291,44.9,11.8,8.9,5.4,3.6,349,cutting
+MEAL_0636,Shakshuka (3 Eggs + Tomato Sauce) + Pita Bread,401,392,21.7,37.2,17.5,4.7,6.4,727,cutting
+MEAL_0637,Grilled Sirloin + Baked Sweet Potato + Salad,323,350,33.8,28.8,10.0,3.9,4.6,351,cutting
+MEAL_0638,2% Greek Yogurt + Granola + Apple Slices,378,394,26.5,50.2,10.2,4.9,17.8,160,cutting
+MEAL_0639,Beef Stroganoff + Egg Noodles,455,722,41.9,72.2,29.1,2.9,4.5,713,bulking
+MEAL_0640,Fried Egg & Cheddar Bagel Sandwich,291,550,23.7,62.5,22.9,2.4,7.4,811,bulking
+MEAL_0641,Oatmeal + Skim Milk + Whey + Mixed Berries,491,480,41.1,58.7,8.6,7.4,14.4,308,cutting
+MEAL_0642,Cheddar Cheese Omelet + Buttered White Toast,231,328,21.8,23.5,17.0,1.3,2.6,470,cutting
+MEAL_0643,Cottage Cheese & Almond Butter Pancakes + Banana,295,455,27.4,46.6,17.8,5.3,12.2,357,bulking
+MEAL_0644,Scrambled Egg Whites + Smoked Salmon,354,212,36.2,3.9,7.3,0.5,0.6,714,cutting
+MEAL_0645,Low-Fat Quark + Blueberries + Flaxseeds,444,290,37.9,24.5,5.0,5.2,14.6,136,cutting
+MEAL_0646,High-Protein Chicken & Red Lentil Stew,445,387,36.5,45.7,6.8,11.3,3.5,625,cutting
+MEAL_0647,Double Tuna & Avocado Rice Bowl + Sesame Oil,411,595,43.3,57.0,22.3,5.0,2.1,544,bulking
+MEAL_0648,Full-Fat Greek Yogurt + Granola + Honey,389,624,29.1,65.7,26.3,5.3,25.6,207,bulking
+MEAL_0649,Overnight Oats Bulk Jar (Oats + Whole Milk + Whey + Walnuts),434,590,36.4,69.0,18.7,7.5,16.3,294,bulking
+MEAL_0650,Grilled Sea Bass + Steamed Spinach + Tomatoes,252,214,32.3,7.0,4.8,2.7,2.5,250,cutting
+MEAL_0651,Cheddar Cheese Omelet + Buttered White Toast,285,475,29.3,34.3,25.3,1.8,3.3,566,bulking
+MEAL_0652,Hummus + Olive Oil + Pita Bread Platter,391,686,23.5,74.7,34.0,11.9,3.5,815,bulking
+MEAL_0653,Salmon Fillet + Quinoa + Steamed Asparagus,456,519,38.2,41.1,22.1,5.8,2.8,521,bulking
+MEAL_0654,Grilled Tilapia + Cauliflower Rice + Green Beans,364,325,52.7,14.9,5.9,6.4,3.7,370,cutting
+MEAL_0655,Salmon Fillet + Quinoa + Steamed Asparagus,441,493,42.4,39.2,18.2,5.6,2.9,438,cutting
+MEAL_0656,Shawarma Rice Platter + Yellow Rice + Garlic Sauce,444,654,46.8,64.7,23.6,2.7,3.2,814,bulking
+MEAL_0657,Rice Cakes + Boiled Eggs + Avocado,188,190,13.4,16.2,8.0,3.2,0.7,303,cutting
+MEAL_0658,Chicken Breast + White Rice + Olive Oil,504,776,69.3,84.2,18.7,1.9,0.9,535,bulking
+MEAL_0659,Beef Lasagna + Side Garlic Bread,514,735,35.8,76.0,32.7,4.6,9.3,939,bulking
+MEAL_0660,Double Tuna & Avocado Rice Bowl + Sesame Oil,428,636,47.7,64.3,20.1,4.9,2.5,627,bulking
+MEAL_0661,Tuna & White Bean Mediterranean Salad,312,298,35.3,27.4,5.2,7.0,1.7,560,cutting
+MEAL_0662,Creamy Garlic Shrimp Risotto + Parmesan,376,572,28.3,76.3,18.1,1.9,2.4,574,bulking
+MEAL_0663,Brioche French Toast + Eggs + Whey & Maple,525,805,43.8,93.0,28.1,3.7,27.0,619,bulking
+MEAL_0664,Tuna Salad + Cucumber + Lemon Olive Oil Dressing,238,207,28.7,7.8,5.7,2.3,2.5,439,cutting
+MEAL_0665,Beef Stroganoff + Egg Noodles,602,807,54.1,85.8,28.6,3.7,4.8,1027,bulking
+MEAL_0666,Pesto Chicken Pasta with Pine Nuts & Olive Oil,409,712,42.8,81.4,23.7,3.2,2.9,681,bulking
+MEAL_0667,Baked Ziti with Ground Turkey & Mozzarella,603,950,53.9,109.7,31.7,6.6,8.6,899,bulking
+MEAL_0668,Grilled Prawns + Roasted Bell Peppers & Onion,402,353,55.5,18.5,5.9,4.5,6.8,629,cutting
+MEAL_0669,Minced Turkey Breast Stir-Fry + Cabbage & Carrots,343,316,39.6,19.3,7.0,6.1,4.5,456,cutting
+MEAL_0670,Spaghetti Bolognese (Pasta + Ground Beef 85/15),587,923,61.6,103.0,29.5,6.6,8.5,906,bulking
+MEAL_0671,Low-Fat Quark + Blueberries + Flaxseeds,292,187,27.9,13.0,3.5,3.7,10.0,100,cutting
+MEAL_0672,Scrambled Eggs + Cheddar + Toast + Hashbrowns,365,591,31.7,59.8,25.5,3.3,4.1,670,bulking
+MEAL_0673,Low-Fat Kefir + Whey Isolate + Raspberries,350,248,33.2,21.5,4.1,4.6,11.2,186,cutting
+MEAL_0674,Whole Wheat Chicken Wrap + Greek Yogurt Sauce,348,437,43.6,33.9,12.9,4.8,3.0,576,cutting
+MEAL_0675,Peanut Butter & Honey Whole Wheat Toast,193,422,14.2,45.2,20.2,5.0,17.8,393,bulking
+MEAL_0676,Large Beef & Bean Burrito with Cheese & Guac,510,845,48.3,81.1,34.7,9.4,4.0,816,bulking
+MEAL_0677,Sardines in Water + Tomato & Onion Salad,177,189,21.8,5.2,7.4,1.9,2.2,374,cutting
+MEAL_0678,Chicken Biryani Bowl with Spiced Rice & Cashews,647,917,54.5,111.0,28.2,4.8,6.1,930,bulking
+MEAL_0679,Shakshuka (3 Eggs + Tomato Sauce) + Pita Bread,513,503,27.9,45.5,23.8,6.3,8.2,748,cutting
+MEAL_0680,Grilled Tilapia + Cauliflower Rice + Green Beans,470,357,56.9,15.0,7.6,7.7,4.5,544,cutting
+MEAL_0681,Cottage Cheese & Almond Butter Pancakes + Banana,300,452,26.5,52.2,15.3,4.2,12.9,331,bulking
+MEAL_0682,Cheddar Cheese Omelet + Buttered White Toast,284,459,24.0,31.8,25.0,1.9,3.4,665,bulking
+MEAL_0683,Grilled Salmon + Basmati Rice + Avocado,618,994,73.2,96.9,34.9,7.9,3.5,648,bulking
+MEAL_0684,Brioche French Toast + Eggs + Whey & Maple,506,742,43.5,88.9,23.5,3.9,29.8,748,bulking
+MEAL_0685,High-Protein Chicken & Red Lentil Stew,598,540,55.3,55.0,10.6,15.2,5.5,815,cutting
+MEAL_0686,"Trail Mix Bowl (Almonds, Walnuts, Dark Choc, Raisins)",126,463,12.8,39.9,28.9,6.2,25.2,95,bulking
+MEAL_0687,Boiled Eggs + Cucumber & Tomato Plate,242,235,20.0,7.2,15.2,1.8,3.1,244,cutting
+MEAL_0688,Cottage Cheese & Almond Butter Pancakes + Banana,396,600,36.8,61.0,23.0,6.6,18.7,536,bulking
+MEAL_0689,Beef Kofta Sandwich + Tahini + Baladi Bread,246,404,23.3,36.0,17.5,2.9,1.8,515,bulking
+MEAL_0690,Beef Stroganoff + Egg Noodles,488,803,59.3,71.7,32.5,3.7,5.0,823,bulking
+MEAL_0691,Loaded Baked Potato + Ground Beef + Cheddar + Sour Cream,410,606,44.7,56.8,22.0,5.2,3.7,604,bulking
+MEAL_0692,Full-Fat Greek Yogurt + Granola + Honey,249,355,15.9,38.9,15.3,3.7,19.4,143,bulking
+MEAL_0693,"Protein Energy Balls (Oats, Peanut Butter, Dates, Whey)",195,518,21.0,57.3,22.8,6.7,29.0,146,bulking
+MEAL_0694,Bulk Whey Smoothie (Whole Milk + Oats + PB + Honey),418,606,33.9,75.1,18.4,4.9,25.2,237,bulking
+MEAL_0695,Pesto Chicken Pasta with Pine Nuts & Olive Oil,441,768,48.3,85.4,26.9,4.5,3.1,880,bulking
+MEAL_0696,Shawarma Rice Platter + Yellow Rice + Garlic Sauce,494,724,48.6,75.2,24.7,2.9,3.6,803,bulking
+MEAL_0697,PB & Banana Triple-Decker Sandwich + Whole Milk,338,549,26.3,67.6,20.9,8.0,17.4,499,bulking
+MEAL_0698,Garlic Shrimp Stir-Fry + Zucchini Noodles,405,331,51.1,16.3,6.7,3.5,4.4,638,cutting
+MEAL_0699,Full-Fat Cottage Cheese + Honey + Walnuts,236,396,24.7,24.1,21.1,2.3,18.6,481,bulking
+MEAL_0700,Shakshuka (3 Eggs + Tomato Sauce) + Pita Bread,309,309,15.9,32.5,14.2,4.3,6.2,537,cutting
+MEAL_0701,Lentil Soup + Grilled Chicken Strips,482,405,54.9,33.2,5.7,8.8,3.6,807,cutting
+MEAL_0702,Chicken Alfredo Pasta with Cream & Parmesan,496,943,68.4,89.6,35.7,4.9,5.1,870,bulking
+MEAL_0703,Chicken Shawarma Salad Bowl (Light Tahini),337,350,50.9,17.5,9.2,4.2,3.7,631,cutting
+MEAL_0704,Peanut Butter & Honey Whole Wheat Toast,255,580,18.7,64.9,26.6,7.0,19.8,521,bulking
+MEAL_0705,Tuna & Chickpea Mediterranean Bowl,433,452,40.0,46.0,11.7,9.8,4.0,609,cutting
+MEAL_0706,Grilled Tilapia + Cauliflower Rice + Green Beans,350,304,46.9,15.7,6.1,5.9,3.7,365,cutting
+MEAL_0707,Tuna & Chickpea Mediterranean Bowl,435,435,51.6,33.0,10.6,9.0,4.2,585,cutting
+MEAL_0708,2% Greek Yogurt + Granola + Apple Slices,283,277,19.0,36.9,6.6,3.3,14.1,140,cutting
+MEAL_0709,Egg White Omelet + Mushrooms & Spinach,279,273,40.3,6.7,7.4,3.3,2.1,398,cutting
+MEAL_0710,Hummus + Olive Oil + Pita Bread Platter,309,503,16.7,55.1,24.1,8.7,2.7,591,bulking
+MEAL_0711,Chicken Caesar Salad (Greek Yogurt Dressing),363,323,42.3,13.6,10.8,3.7,3.6,610,cutting
+MEAL_0712,Low-Fat Kefir + Whey Isolate + Raspberries,322,198,28.1,12.2,3.1,4.1,10.8,194,cutting
+MEAL_0713,PB & Banana Triple-Decker Sandwich + Whole Milk,493,773,32.7,102.5,25.5,9.9,28.3,692,bulking
+MEAL_0714,Grilled Salmon + Steamed Kale & Zucchini,339,401,38.1,16.5,18.8,4.9,3.1,464,cutting
+MEAL_0715,Whey Isolate Shake in Water + Green Apple,380,230,27.5,26.7,1.6,5.0,15.8,144,cutting
+MEAL_0716,Poached Chicken Breast + Green Salad + Lemon,214,183,32.1,5.2,4.5,2.6,1.8,255,cutting
+MEAL_0717,Hummus + Olive Oil + Pita Bread Platter,377,603,19.7,61.7,30.9,11.8,2.9,824,bulking
+MEAL_0718,Beef Kofta Sandwich + Tahini + Baladi Bread,341,533,34.6,44.9,25.2,4.6,3.2,740,bulking
+MEAL_0719,Grilled Chicken Skewers + Tabbouleh Salad,333,354,47.3,24.9,8.3,4.5,2.9,477,cutting
+MEAL_0720,Oatmeal + Skim Milk + Whey + Mixed Berries,513,462,50.5,45.5,8.1,9.5,18.3,276,cutting
+MEAL_0721,Teriyaki Chicken Thighs + Jasmine Rice,461,723,46.8,82.8,22.3,2.5,13.1,683,bulking
+MEAL_0722,0% Greek Yogurt Bowl + Strawberries + Chia,287,148,20.6,15.8,1.9,3.2,8.7,81,cutting
+MEAL_0723,Pesto Chicken Pasta with Pine Nuts & Olive Oil,553,951,66.7,99.4,31.1,5.1,4.0,886,bulking
+MEAL_0724,Roasted Chicken Thighs + White Rice,399,544,35.3,49.9,22.1,1.2,0.5,536,bulking
+MEAL_0725,Scrambled Egg Whites + Smoked Salmon,408,320,53.6,3.9,9.3,0.7,0.7,854,cutting
+MEAL_0726,Grilled Salmon + Steamed Kale & Zucchini,276,316,31.5,10.4,17.6,4.9,2.7,396,cutting
+MEAL_0727,Granola Bar + Whey Shake with Whole Milk,433,452,32.7,43.7,16.0,3.9,22.6,314,cutting
+MEAL_0728,Egg White Omelet + Mushrooms & Spinach,190,167,25.3,3.9,5.9,1.9,1.4,225,cutting
+MEAL_0729,Bulk Whey Smoothie (Whole Milk + Oats + PB + Honey),696,962,53.8,109.6,35.6,8.5,41.6,429,bulking
+MEAL_0730,0% Greek Yogurt Bowl + Strawberries + Chia,378,226,27.7,20.9,2.9,5.1,11.4,118,cutting
+MEAL_0731,Roast Chicken Leg Quarters + Sweet Potato Mash + Butter,371,576,37.4,53.7,25.6,4.4,6.9,501,bulking
+MEAL_0732,Whey Isolate Shake in Water + Green Apple,444,289,39.8,25.2,1.6,5.7,17.3,200,cutting
+MEAL_0733,Whole Wheat Chicken Wrap + Greek Yogurt Sauce,401,490,46.8,46.7,12.6,5.4,3.2,683,cutting
+MEAL_0734,Spaghetti Bolognese (Pasta + Ground Beef 85/15),456,765,44.9,93.1,23.3,5.4,7.0,724,bulking
+MEAL_0735,Low-Fat Kefir + Whey Isolate + Raspberries,305,229,30.7,16.5,3.1,3.9,11.1,173,cutting
+MEAL_0736,Salmon Fillet + Quinoa + Steamed Asparagus,385,415,41.3,26.6,16.7,4.8,2.7,404,cutting
+MEAL_0737,Full-Fat Cottage Cheese + Honey + Walnuts,308,523,31.3,36.1,26.9,2.5,21.2,466,bulking
+MEAL_0738,Chicken & Vegetable Clear Broth Soup + Boiled Egg,397,267,37.4,13.6,6.4,3.2,2.6,636,cutting
+MEAL_0739,Cottage Cheese + Banana + Sliced Almonds,320,373,25.8,32.3,15.4,4.4,13.8,433,cutting
+MEAL_0740,Double Tuna & Avocado Rice Bowl + Sesame Oil,334,567,38.4,58.3,19.0,3.8,2.1,480,bulking
+MEAL_0741,Low-Fat Kefir + Whey Isolate + Raspberries,333,241,33.8,17.6,3.3,4.0,10.7,168,cutting
+MEAL_0742,Full-Fat Cottage Cheese + Honey + Walnuts,262,379,20.4,30.4,20.1,2.4,20.0,504,cutting
+MEAL_0743,"Trail Mix Bowl (Almonds, Walnuts, Dark Choc, Raisins)",95,389,9.2,38.3,21.2,4.5,21.9,71,bulking
+MEAL_0744,Loaded Baked Potato + Ground Beef + Cheddar + Sour Cream,377,547,39.4,56.1,18.3,4.7,4.1,591,bulking
+MEAL_0745,Low-Fat Quark + Blueberries + Flaxseeds,368,250,32.8,18.7,4.8,4.5,11.5,125,cutting
+MEAL_0746,0% Greek Yogurt Bowl + Strawberries + Chia,424,252,32.2,26.4,3.4,5.2,15.4,118,cutting
+MEAL_0747,Brioche French Toast + Eggs + Whey & Maple,477,676,41.7,75.0,24.5,2.7,21.7,603,bulking
+MEAL_0748,"Protein Energy Balls (Oats, Peanut Butter, Dates, Whey)",145,351,12.7,43.9,14.3,4.5,22.2,141,cutting
+MEAL_0749,Chicken Caesar Salad (Greek Yogurt Dressing),231,220,29.7,7.6,7.1,2.4,1.9,384,cutting
+MEAL_0750,Grilled Lamb Chops + Couscous + Olive Oil,424,623,33.5,66.7,24.7,3.7,1.6,607,bulking
+MEAL_0751,Lean Beef Stir-Fry + Brown Rice + Broccoli,505,536,48.6,50.3,14.6,5.9,4.4,813,cutting
+MEAL_0752,Whole Wheat Chicken Wrap + Greek Yogurt Sauce,453,557,60.0,45.4,14.8,5.3,3.2,748,cutting
+MEAL_0753,Low-Fat Kefir + Whey Isolate + Raspberries,406,292,38.2,23.5,4.4,5.0,12.6,192,cutting
+MEAL_0754,Sardines in Olive Oil + Sourdough + Avocado,293,525,26.1,57.3,21.3,6.2,1.9,525,bulking
+MEAL_0755,Grilled Tilapia + Cauliflower Rice + Green Beans,323,288,47.7,12.1,4.5,4.8,3.4,371,cutting
+MEAL_0756,Bulk Whey Smoothie (Whole Milk + Oats + PB + Honey),544,800,45.1,96.4,25.6,7.6,26.4,348,bulking
+MEAL_0757,Fried Egg & Cheddar Bagel Sandwich,192,351,15.3,32.1,16.7,1.8,5.2,540,bulking
+MEAL_0758,Egg White Omelet + Mushrooms & Spinach,228,214,29.6,5.1,7.2,2.4,1.6,310,cutting
+MEAL_0759,Scrambled Eggs + Cheddar + Toast + Hashbrowns,315,435,26.6,35.7,21.1,2.7,2.6,652,bulking
+MEAL_0760,Roasted Chicken Thighs + White Rice,280,365,26.8,37.5,11.1,0.9,0.4,326,bulking
+MEAL_0761,Grilled Sea Bass + Steamed Spinach + Tomatoes,256,210,35.5,7.3,6.4,3.3,2.3,327,cutting
+MEAL_0762,Chicken Shawarma Salad Bowl (Light Tahini),414,395,49.6,19.6,11.4,6.2,4.0,662,cutting
+MEAL_0763,Turkey Meatballs + Zucchini & Whole Wheat Pasta,559,593,63.1,53.0,14.7,7.8,7.0,681,cutting
+MEAL_0764,Beef Kofta Sandwich + Tahini + Baladi Bread,282,420,29.4,34.0,19.4,3.4,2.3,571,bulking
+MEAL_0765,Chicken Fajita Lettuce Cups + Peppers & Salsa,358,300,42.7,18.5,6.9,5.2,4.9,532,cutting
+MEAL_0766,Oatmeal + Skim Milk + Whey + Mixed Berries,375,396,36.7,52.8,5.3,5.0,9.4,252,cutting
+MEAL_0767,Grilled Chicken Pesto Panini + Sweet Potato Fries,358,486,34.7,48.1,17.7,3.7,4.6,666,bulking
+MEAL_0768,Sliced Turkey Breast Lettuce Wraps + Mustard,285,270,48.4,9.1,5.7,3.4,2.6,788,cutting
+MEAL_0769,Cottage Cheese & Almond Butter Pancakes + Banana,318,547,27.8,66.2,18.4,6.6,14.4,416,bulking
+MEAL_0770,Grilled Tilapia + Cauliflower Rice + Green Beans,402,359,52.4,19.8,7.6,7.3,3.9,405,cutting
+MEAL_0771,Tuna & White Bean Mediterranean Salad,345,325,39.2,28.6,6.0,7.5,1.6,542,cutting
+MEAL_0772,Double Tuna & Avocado Rice Bowl + Sesame Oil,607,811,57.9,84.2,28.3,7.2,3.8,767,bulking
+MEAL_0773,Sardines in Olive Oil + Sourdough + Avocado,391,636,33.3,60.6,28.8,6.4,2.2,639,bulking
+MEAL_0774,Shawarma Rice Platter + Yellow Rice + Garlic Sauce,342,495,35.6,53.5,15.0,2.0,2.6,592,bulking
+MEAL_0775,Brioche French Toast + Eggs + Whey & Maple,511,778,44.4,91.6,25.1,3.7,30.3,630,bulking
+MEAL_0776,Grilled Chicken Burger on Whole Bun (No Mayo),474,516,52.2,44.5,14.9,6.0,6.8,793,cutting
+MEAL_0777,Chicken Breast + White Rice + Olive Oil,614,822,67.2,88.6,21.4,2.4,1.0,633,bulking
+MEAL_0778,Grilled Halloumi & Chicken Rice Bowl + Tahini,601,902,58.5,81.3,38.3,4.9,4.8,1265,bulking
+MEAL_0779,Baked Lean Chicken Kofta + Grilled Eggplant,239,237,31.6,9.8,8.5,4.5,3.3,261,cutting
+MEAL_0780,Lean Sirloin Steak + Mixed Arugula Salad,318,322,43.6,10.5,11.5,3.8,3.7,436,cutting
+MEAL_0781,Lean Sirloin Steak + Mixed Arugula Salad,320,290,43.6,10.1,9.4,3.7,4.0,446,cutting
+MEAL_0782,Sirloin Steak + Mashed Potatoes + Butter,614,846,69.2,73.8,32.8,4.9,4.2,684,bulking
+MEAL_0783,Low-Fat Cottage Cheese + Bell Peppers & Tomato,300,180,24.3,10.4,4.9,2.1,6.2,461,cutting
+MEAL_0784,Grilled Kofta + Tahini + Rice + Pita Bread,667,1128,67.3,119.2,41.3,7.1,4.8,1093,bulking
+MEAL_0785,Lean Beef Stir-Fry + Brown Rice + Broccoli,388,441,38.4,40.5,12.6,5.3,3.4,498,cutting
+MEAL_0786,Grilled Sirloin + Baked Sweet Potato + Salad,340,317,32.4,28.6,7.9,4.3,6.0,350,cutting
+MEAL_0787,Grilled Chicken Pesto Panini + Sweet Potato Fries,443,697,44.1,76.0,25.0,4.8,7.2,717,bulking
+MEAL_0788,Lean Sirloin Steak + Mixed Arugula Salad,332,341,50.2,11.2,10.9,3.4,3.3,515,cutting
+MEAL_0789,Baked Haddock + Mashed Cauliflower + Peas,392,307,46.9,19.3,4.2,6.3,5.3,453,cutting
+MEAL_0790,Turkey Meatballs + Zucchini & Whole Wheat Pasta,331,333,34.5,29.7,9.6,4.7,3.7,452,cutting
+MEAL_0791,Beef Stroganoff + Egg Noodles,450,702,40.5,73.6,27.3,3.1,5.1,697,bulking
+MEAL_0792,Grilled Prawns + Roasted Bell Peppers & Onion,255,200,32.5,10.5,3.0,2.7,3.7,384,cutting
+MEAL_0793,Grilled Sirloin + Baked Sweet Potato + Salad,524,555,52.7,47.7,16.3,8.1,7.8,440,cutting
+MEAL_0794,Low-Fat Quark + Blueberries + Flaxseeds,280,176,27.1,13.1,3.0,3.3,6.9,107,cutting
+MEAL_0795,Hummus + Olive Oil + Pita Bread Platter,308,548,19.3,58.9,27.3,9.3,2.5,650,bulking
+MEAL_0796,Garlic Shrimp Stir-Fry + Zucchini Noodles,438,343,54.7,16.0,7.6,4.5,4.4,694,cutting
+MEAL_0797,Oats Cooked in Water + Whey + Cinnamon,308,294,31.2,28.7,5.0,4.7,1.8,222,cutting
+MEAL_0798,Protein Oat Pancakes + Maple Syrup + Almond Butter,300,512,25.2,64.6,15.9,4.9,19.8,373,bulking
+MEAL_0799,Banana Oat Smoothie (Whole Milk + Banana + Oats + PB),297,320,13.0,41.4,10.7,4.7,16.9,141,bulking
+MEAL_0800,Grilled Sirloin + Baked Sweet Potato + Salad,569,590,59.0,56.5,15.1,8.0,9.2,648,cutting
+MEAL_0801,Fried Egg & Cheddar Bagel Sandwich,322,527,30.6,55.8,20.7,2.5,7.8,976,bulking
+MEAL_0802,Boiled Eggs + Cucumber & Tomato Plate,286,254,21.9,8.0,16.3,2.7,4.3,308,cutting
+MEAL_0803,High-Protein Chicken & Red Lentil Stew,464,421,48.1,42.3,6.7,10.7,4.2,588,cutting
+MEAL_0804,Chicken Fajita Lettuce Cups + Peppers & Salsa,425,374,54.0,20.4,9.6,5.3,6.1,746,cutting
+MEAL_0805,Whole Wheat Toast + Scrambled Eggs + Avocado,423,559,30.0,41.7,30.0,9.8,3.5,627,bulking
+MEAL_0806,Lean Beef Stir-Fry + Brown Rice + Broccoli,573,597,57.8,49.6,17.5,7.8,5.7,749,bulking
+MEAL_0807,Creamy Garlic Shrimp Risotto + Parmesan,594,769,46.5,96.5,23.0,3.0,4.3,972,bulking
+MEAL_0808,Sourdough Avocado Toast + Fried Eggs + Olive Oil,351,565,24.3,50.5,30.9,10.3,3.7,674,bulking
+MEAL_0809,Cheddar Cheese Omelet + Buttered White Toast,283,423,24.3,33.5,20.2,1.4,2.8,640,bulking
+MEAL_0810,Sliced Turkey Breast Lettuce Wraps + Mustard,238,214,37.0,9.5,4.0,2.6,2.1,565,cutting
+MEAL_0811,Chicken Shawarma Salad Bowl (Light Tahini),370,408,56.9,17.1,12.5,4.8,4.4,590,cutting
+MEAL_0812,Lentil Soup + Grilled Chicken Strips,385,338,41.2,32.9,5.2,8.3,2.7,630,cutting
+MEAL_0813,Grilled Halloumi & Chicken Rice Bowl + Tahini,554,955,71.2,98.6,30.9,4.2,4.3,1058,bulking
+MEAL_0814,Egg White Omelet + Mushrooms & Spinach,215,193,27.2,5.3,6.7,2.0,1.6,318,cutting
+MEAL_0815,Large Beef & Bean Burrito with Cheese & Guac,581,832,54.7,92.1,27.4,11.1,4.3,1129,bulking
+MEAL_0816,Grilled Chicken Breast + Basmati Rice + Veggies,314,310,34.6,32.7,5.9,2.8,1.7,309,cutting
+MEAL_0817,Baked Cod Fillet + Roasted Asparagus + Lemon,316,227,38.3,8.0,4.4,4.2,2.5,308,cutting
+MEAL_0818,Grilled Sirloin + Baked Sweet Potato + Salad,451,481,42.5,44.6,13.5,6.4,7.9,449,cutting
+MEAL_0819,Grilled Chicken Pesto Panini + Sweet Potato Fries,312,498,35.7,49.5,16.6,3.4,5.0,537,bulking
+MEAL_0820,Full-Fat Cottage Cheese + Honey + Walnuts,338,537,28.6,35.8,30.2,3.3,26.7,593,bulking
+MEAL_0821,Teriyaki Chicken Thighs + Jasmine Rice,536,852,52.6,106.7,23.3,3.1,15.1,878,bulking
+MEAL_0822,Sardines in Water + Tomato & Onion Salad,180,164,20.7,5.2,6.7,2.5,2.2,342,cutting
+MEAL_0823,Grilled Kofta + Tahini + Rice + Pita Bread,667,1010,63.4,110.7,35.9,6.0,4.6,927,bulking
+MEAL_0824,Beef Lasagna + Side Garlic Bread,554,835,50.0,76.1,35.0,4.9,9.4,1066,bulking
+MEAL_0825,Grilled Halloumi & Chicken Rice Bowl + Tahini,461,683,43.9,74.1,23.9,3.8,3.4,828,bulking
+MEAL_0826,Banana Oat Smoothie (Whole Milk + Banana + Oats + PB),474,572,24.1,75.1,18.8,6.8,26.7,215,bulking
+MEAL_0827,Baked Cod Fillet + Roasted Asparagus + Lemon,386,283,48.6,12.0,5.5,5.6,3.1,384,cutting
+MEAL_0828,Coconut Chicken Curry + Basmati Rice,409,590,40.5,66.6,19.1,2.5,4.5,624,bulking
+MEAL_0829,"Protein Energy Balls (Oats, Peanut Butter, Dates, Whey)",165,399,15.1,47.8,16.8,4.6,23.9,135,bulking
+MEAL_0830,Roast Chicken Leg Quarters + Sweet Potato Mash + Butter,554,903,56.6,82.0,39.1,6.2,10.7,677,bulking
+MEAL_0831,Baked Cod Fillet + Roasted Asparagus + Lemon,291,253,43.3,8.5,3.7,3.7,2.3,313,cutting
+MEAL_0832,"Protein Energy Balls (Oats, Peanut Butter, Dates, Whey)",150,368,17.2,39.2,15.5,4.6,16.3,156,bulking
+MEAL_0833,Sourdough Avocado Toast + Fried Eggs + Olive Oil,204,366,17.0,27.2,21.5,4.9,2.1,331,bulking
+MEAL_0834,Large Beef & Bean Burrito with Cheese & Guac,494,732,41.3,79.8,28.1,9.8,4.4,889,bulking
+MEAL_0835,Mass Gainer Oats (Oats + Whole Milk + Banana + PB),335,548,24.7,71.3,17.8,6.2,18.5,222,bulking
+MEAL_0836,Oatmeal + Skim Milk + Whey + Mixed Berries,445,429,37.6,57.8,6.5,7.2,13.6,289,cutting
+MEAL_0837,Lean Sirloin Steak + Mixed Arugula Salad,217,223,29.1,6.7,7.8,2.6,2.8,330,cutting
+MEAL_0838,Tofu & Cashew Stir-Fry + Jasmine Rice,634,813,42.7,94.2,29.4,9.6,10.1,870,bulking
+MEAL_0839,Grilled Chicken Burger on Whole Bun (No Mayo),427,548,59.9,44.9,14.4,5.2,7.0,748,cutting
+MEAL_0840,Baked Haddock + Mashed Cauliflower + Peas,443,357,52.9,21.9,5.1,7.9,5.9,563,cutting
