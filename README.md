@@ -49,7 +49,7 @@ BulkOrCut-Meal-Classifier-Web-App/
 ├── best_meal_model.joblib                # Saved model / pipeline artifact
 ├── meals_nutrition_bulking_cutting_v2.csv # Meal nutrition dataset
 └── requirements.txt                      # Python dependencies
-```[cite: 2]
+```
 
 ---
 
